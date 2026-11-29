@@ -1,88 +1,128 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Contact</title>
 </head>
+
 <body>
+
+<header>
     <h1>Contact</h1>
-    <p>Reach out to our team for support, registrations, sponsorships, and other event inquiries.</p>
+    <p>
+        Reach out to our team for support, registrations,
+        sponsorships, and other event inquiries.
+    </p>
+</header>
 
-    <div>
-        <h2>Contact information</h2>
-        <p>please fill your info</p>
-    
-        <div>
-            <h3>Our Location</h3>
-            <p>asdfasdfadsfads</p>
-        </div>
-    
-        <div>
-            <h3>email us</h3>
-            <p>sadfadsf@gadsg.com</p>
-        </div>
+<main>
+
+    <!-- Contact Information -->
+
+    <section>
+        <h2>Contact Information</h2>
+        <p>Please find our contact information below.</p>
 
         <div>
             <h3>Our Location</h3>
-            <p>asdfasdfadsfads</p>
+            <p>Conference address will be added here.</p>
         </div>
 
         <div>
-            <h3>email us</h3>
-            <p>sadfadsf@gadsg.com</p>
+            <h3>Email Us</h3>
+            <p>
+                <a href="mailto:contact@example.com">
+                    contact@example.com
+                </a>
+            </p>
         </div>
+    </section>
 
-        <form action="get">
-            <label for="user"></label>
-            <input type="text" id="user" name="name" placeholder="Name*">
-        </form>
+    <!-- Social Media -->
 
-        <form action="post">
-            <label for="user"></label>
-            <input type="text" id="user" name="email" placeholder="Email*">
-        </form>
+    <section>
+        <h2>Follow Us</h2>
 
-        <form action="post">
-            <label for="user"></label>
-            <input type="text" id="user" name="phone" placeholder="Phone*">
-        </form>
-        
-        <form action="post">
-            <label for="user"></label>
-            <input type="text" id="user" name="subject" placeholder="Subject">
-        </form>
-        
-        <form action="post">
-            <label for="user"></label>
-            <input type="text">
-            <select>
-                <optio>asdf</optio>
-                <option value="ds">sdaf</option>
-                <option value="asdf">asdfa</option>
-            </select>
-        </form>
+        <ul>
+            <li><a href="#">Facebook</a></li>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">LinkedIn</a></li>
+            <li><a href="#">TikTok</a></li>
+            <li><a href="#">Twiter</a></li>
 
-        <form action="post">
-            <label for="user"></label>
-            <textarea name="message" id="message" cols="30" rows="10" placeholder="Message"></textarea>
-            
-        </form>
+        </ul>
+    </section>
 
-        <form action="">
-            <label for="user"></label>
+    <!-- Contact Form -->
+
+    <section>
+        <h2>Send Us a Message</h2>
+
+        <form action="#" method="post">
+
+            <div>
+                <label for="name">Name</label>
+                <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Enter your name"
+                        required
+                >
+            </div>
+
+            <div>
+                <label for="email">Email</label>
+                <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email"
+                        required
+                >
+            </div>
+
+            <div>
+                <label for="phone">Phone (Optional)</label>
+                <input
+                        type="tel"
+                        id="phone"
+                        name="phone"
+                        placeholder="Enter your phone"
+                >
+            </div>
+
+            <div>
+                <label for="subject">Subject</label>
+                <input
+                        type="text"
+                        id="subject"
+                        name="subject"
+                        placeholder="Enter the subject"
+                        required
+                >
+            </div>
+
+            <div>
+                <label for="message">Message</label>
+                <textarea
+                        id="message"
+                        name="message"
+                        rows="6"
+                        placeholder="Write your message here"
+                        required
+                ></textarea>
+            </div>
+
             <button type="submit">Send Message</button>
+
         </form>
-        <button></button>
-        
-    
-    
-    </div>
+    </section>
 
-
-
+</main>
 
 </body>
 </html>
