@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Registration</title>
+</head>
+
+<body>
+
+<header>
+    <p>Home / Register</p>
+
+    <h1>Register to Be Part of Our Conference</h1>
+
+    <p>Please fill in the information below to register.</p>
+</header>
+
+<main>
+
+    <form action="#" method="post"
+          enctype="multipart/form-data">
+
+        <!-- Personal Information -->
+
+        <fieldset>
+
+            <legend>Personal Information</legend>
+
+            <div>
+                <label for="fname">First Name</label>
+
+                <input
+                        type="text"
+                        id="fname"
+                        name="first_name"
+                        placeholder="First Name"
+                        required
+                >
+            </div>
+
+            <div>
+                <label for="lname">Last Name</label>
+
+                <input
+                        type="text"
+                        id="lname"
+                        name="last_name"
+                        placeholder="Last Name"
+                        required
+                >
+            </div>
+
+            <div>
+                <label for="email">Email</label>
+
+                <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Email"
+                        required
+                >
+            </div>
+
+            <div>
+                <label for="phone">Phone</label>
+
+                <input
+                        type="tel"
+                        id="phone"
+                        name="phone"
+                        placeholder="Phone"
+                        required
+                >
+            </div>
+
+            <div>
+                <label for="organization">
+                    Organization / Institution
+                </label>
+
+                <input
+                        type="text"
+                        id="organization"
+                        name="organization"
+                        placeholder="Organization / Institution"
+                        required
+                >
+            </div>
+
+        </fieldset>
+
+
+        <!-- Conference Preferences -->
+
+        <fieldset>
+
+            <legend>Conference Preferences</legend>
+
+            <div>
+                <label for="category">
+                    Participant Category
+                </label>
+
+                <select
+                        name="category"
+                        id="category"
+                        required
+                >
+
+                    <option value="">Select your category</option>
+
+                    <option value="student">Student</option>
+
+                    <option value="professional">Professional</option>
+
+                    <option value="academic">Academic</option>
+
+                </select>
+            </div>
+
+
+            <fieldset>
+
+                <legend>Choose Your Sessions</legend>
+
+                <div>
+                    <input
+                            type="checkbox"
+                            id="session1"
+                            name="sessions[]"
+                            value="session1"
+                    >
+
+                    <label for="session1">
+                        Web Development
+                    </label>
+                </div>
+
+                <div>
+                    <input
+                            type="checkbox"
+                            id="session2"
+                            name="sessions[]"
+                            value="session2"
+                    >
+
+                    <label for="session2">
+                        Artificial Intelligence
+                    </label>
+                </div>
+
+                <div>
+                    <input
+                            type="checkbox"
+                            id="session3"
+                            name="sessions[]"
+                            value="session3"
+                    >
+
+                    <label for="session3">
+                        Cybersecurity
+                    </label>
+                </div>
+
+            </fieldset>
+
+
+            <!-- Student Certificate -->
+
+            <div id="certificate-field">
+
+                <label for="certificate">
+                    Enrollment Certificate (Students Only)
+                </label>
+
+                <input
+                        type="file"
+                        id="certificate"
+                        name="certificate"
+                        accept=".pdf,image/*"
+                >
+
+            </div>
+
+        </fieldset>
+
+
+        <!-- Terms and Conditions -->
+
+        <fieldset>
+
+            <legend>Terms and Conditions</legend>
+
+            <div>
+                <input
+                        type="checkbox"
+                        id="terms"
+                        name="terms"
+                        required
+                >
+
+                <label for="terms">
+                    I accept the terms and conditions.
+                </label>
+            </div>
+
+        </fieldset>
+
+
+        <button type="submit">Register Now</button>
+
+    </form>
+
+</main>
+</body>
+</html>
