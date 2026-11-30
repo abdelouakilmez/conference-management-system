@@ -58,3 +58,194 @@ body {
     margin: 0 auto;
 
 }
+
+
+/* ==================== 2. AYMEN (Program, Speakers, Gallery, FAQ) ==================== */
+
+/* 1. Big Hero Banner with Your Shadowed Constantine Image */
+.hero-banner {
+    position: relative;
+    min-height: 380px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 50px;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.65)),
+                      url("../images/constantine-banner.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero-subtitle {
+    color: #d8b4fe;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 14px;
+}
+
+/* Bottom Breadcrumb Strip inside the Banner */
+.hero-breadcrumb {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: rgba(0, 0, 0, 0.55);
+    color: #ffffff;
+    padding: 12px 0;
+    font-size: 14px;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.hero-breadcrumb a {
+    color: #d1d5db;
+    text-decoration: none;
+}
+
+.hero-breadcrumb a:hover {
+    color: #ffffff;
+}
+
+/* 2. Purple Theme Text */
+.theme-text {
+    color: #500d6c;
+}
+
+/* 3. Day Selector Buttons (DAY 1, DAY 2, DAY 3) */
+.day-btn {
+    min-width: 140px;
+    padding: 14px 20px;
+    background-color: #ffffff;
+    color: #1f2937;
+    border: 1px solid #1f2937;
+    border-radius: 10px !important;
+    text-align: center;
+}
+
+.day-btn:hover {
+    color: #500d6c;
+    border-color: #500d6c;
+}
+
+.day-btn.active {
+    background-color: #500d6c !important;
+    color: #ffffff !important;
+    border-color: #500d6c;
+}
+
+/* 4. Wide Session Cards */
+.session-card {
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 25px 30px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+}
+
+.session-time {
+    color: #500d6c;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.session-room {
+    background-color: #f3e8ff;
+    color: #500d6c;
+    padding: 4px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.session-title {
+    color: #111827;
+    font-weight: bold;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.session-desc {
+    color: #4b5563;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* 5. Speaker Row inside Session Card */
+.speaker-row {
+    border-top: 1px solid #f3f4f6;
+}
+
+.speaker-photo {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #e9d5ff;
+}
+
+.speaker-link {
+    color: #500d6c;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+.speaker-link:hover {
+    color: #3b0752;
+}
+
+/* Additional Program Page Styles (Aymen) */
+.nexus-pills .nav-link:not(.active):hover {
+  border-color: var(--nexus-blue);
+  color: var(--nexus-blue);
+  background-color: rgba(37, 99, 235, 0.05);
+}
+
+.session-time {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 0.92rem;
+  color: var(--nexus-navy);
+  white-space: nowrap;
+}
+
+.badge-track {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 0.22rem 0.6rem;
+  border-radius: 50px;
+}
+
+.track-keynote {
+  background-color: rgba(16, 27, 63, 0.08);
+  color: var(--nexus-navy);
+  border: 1px solid rgba(16, 27, 63, 0.2);
+}
+
+.track-research {
+  background-color: rgba(37, 99, 235, 0.1);
+  color: var(--nexus-blue);
+  border: 1px solid rgba(37, 99, 235, 0.25);
+}
+
+.track-workshop {
+  background-color: rgba(34, 211, 238, 0.16);
+  color: #0E7490;
+  border: 1px solid rgba(34, 211, 238, 0.45);
+}
+
+@media (max-width: 576px) {
+  .nexus-pills {
+    width: 100%;
+  }
+  .nexus-pills .nav-item {
+    flex: 1 1 100%;
+    margin-bottom: 0.4rem;
+  }
+  .nexus-pills .nav-link {
+    width: 100%;
+    margin: 0;
+  }
+}
