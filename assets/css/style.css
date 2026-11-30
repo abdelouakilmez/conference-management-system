@@ -1,5 +1,60 @@
-/* ==================== 1. GLOBAL CSS & AHMED (Home, About, Team, Venue) ==================== */
+/* =========================
+   CSS RESET
+========================= */
 
-/* ==================== 2. AIMEN (Program, Speakers, Gallery, FAQ) ==================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-/* ==================== 3. ABDALLAH (Registration, Contact, Login, Dashboard) ==================== */
+
+/* =========================
+   GLOBAL VARIABLES
+========================= */
+
+:root {
+
+    --primary-color: #14213d;
+
+    --secondary-color: #2563eb;
+
+    --background-color: #f8fafc;
+
+    --text-color: #1e293b;
+
+    --white-color: #ffffff;
+
+}
+
+
+/* =========================
+   BODY
+========================= */
+
+body {
+
+    font-family: Arial, sans-serif;
+
+    background-color: var(--background-color);
+
+    color: var(--text-color);
+
+    line-height: 1.6;
+
+}
+
+
+/* =========================
+   CONTAINER
+========================= */
+
+.container {
+
+    width: 90%;
+
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+}
