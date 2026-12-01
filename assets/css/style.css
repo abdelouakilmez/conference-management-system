@@ -1,0 +1,558 @@
+/* ==========================================================================
+   NEXUS CONFERENCE — COMPLETE STYLESHEET (assets/css/style.css)
+   Brand Identity: Modern Academic + Technology
+   ========================================================================== */
+
+:root {
+  /* Brand Color Palette */
+  --nexus-navy: #101B3F;        /* Primary: Deep Navy */
+  --nexus-navy-deep: #0B132D;   /* Darker Navy for Footer/Depth */
+  --nexus-blue: #2563EB;        /* Secondary: Electric Blue */
+  --nexus-blue-dark: #1D4ED8;   /* Hover Electric Blue */
+  --nexus-cyan: #22D3EE;        /* Accent: Cyan */
+  --nexus-cyan-soft: rgba(34, 211, 238, 0.14);
+
+  /* Neutral & Surface Colors */
+  --nexus-bg: #F8FAFC;          /* Background: Off White */
+  --nexus-surface: #FFFFFF;     /* Surface: White */
+  --nexus-text-main: #0F172A;   /* Primary Dark Text */
+  --nexus-text-muted: #64748B;  /* Secondary Text: Slate Gray */
+  --nexus-border: #E2E8F0;      /* Subtle Card & Table Border */
+
+  /* Typography */
+  --font-heading: 'Space Grotesk', sans-serif;
+  --font-body: 'Inter', sans-serif;
+
+  /* Radii & Shadows */
+  --radius-card: 12px;
+  --radius-btn: 8px;
+  --shadow-card: 0 4px 20px rgba(16, 27, 63, 0.05);
+  --shadow-card-hover: 0 12px 28px rgba(37, 99, 235, 0.12);
+  --transition-base: all 0.25s ease;
+}
+
+/* ==================== 1. GLOBAL BASE, TYPOGRAPHY & BUTTONS ==================== */
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--nexus-bg);
+  color: var(--nexus-text-main);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6,
+.font-heading {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--nexus-navy);
+}
+
+.text-slate {
+  color: var(--nexus-text-muted) !important;
+}
+
+.text-cyan {
+  color: var(--nexus-cyan) !important;
+}
+
+.text-electric {
+  color: var(--nexus-blue) !important;
+}
+
+.bg-navy {
+  background-color: var(--nexus-navy) !important;
+}
+
+.bg-offwhite {
+  background-color: var(--nexus-bg) !important;
+}
+
+/* Buttons (Inter SemiBold) */
+.btn {
+  font-family: var(--font-body);
+  font-weight: 600;
+  border-radius: var(--radius-btn);
+  padding: 0.6rem 1.35rem;
+  transition: var(--transition-base);
+}
+
+.btn-nexus-primary {
+  background-color: var(--nexus-blue);
+  border: 1px solid var(--nexus-blue);
+  color: #FFFFFF;
+}
+
+.btn-nexus-primary:hover {
+  background-color: var(--nexus-blue-dark);
+  border-color: var(--nexus-blue-dark);
+  color: #FFFFFF;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(37, 99, 235, 0.35);
+}
+
+.btn-nexus-cyan {
+  background-color: var(--nexus-cyan);
+  border: 1px solid var(--nexus-cyan);
+  color: var(--nexus-navy);
+  font-weight: 700;
+}
+
+.btn-nexus-cyan:hover {
+  background-color: #06B6D4;
+  border-color: #06B6D4;
+  color: var(--nexus-navy);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(34, 211, 238, 0.35);
+}
+
+.btn-nexus-outline-light {
+  background-color: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: #FFFFFF;
+}
+
+.btn-nexus-outline-light:hover {
+  background-color: rgba(34, 211, 238, 0.12);
+  border-color: var(--nexus-cyan);
+  color: var(--nexus-cyan);
+}
+
+/* ==================== 2. SHARED NAVBAR & BRAND LOGO ==================== */
+
+.nexus-navbar {
+  background-color: rgba(16, 27, 63, 0.96);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(34, 211, 238, 0.15);
+  padding: 0.85rem 0;
+}
+
+.nexus-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  text-decoration: none;
+}
+
+.nexus-brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.05;
+}
+
+.nexus-brand-title {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1.35rem;
+  letter-spacing: 0.06em;
+  color: #FFFFFF;
+}
+
+.nexus-brand-sub {
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  color: var(--nexus-cyan);
+  text-transform: uppercase;
+}
+
+.nexus-navbar .nav-link {
+  color: rgba(255, 255, 255, 0.8);
+  font-weight: 500;
+  font-size: 0.92rem;
+  padding: 0.5rem 0.85rem;
+  border-radius: 6px;
+  transition: var(--transition-base);
+}
+
+.nexus-navbar .nav-link:hover,
+.nexus-navbar .nav-link.active {
+  color: var(--nexus-cyan);
+  background-color: rgba(34, 211, 238, 0.08);
+}
+
+@keyframes nodePulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.55; }
+}
+
+.logo-node {
+  animation: nodePulse 2.8s infinite ease-in-out;
+}
+
+/* ==================== 3. HERO & SUB-PAGE HEADERS ==================== */
+
+.nexus-hero {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 82% 20%, rgba(34, 211, 238, 0.18) 0%, transparent 42%),
+    radial-gradient(circle at 18% 85%, rgba(37, 99, 235, 0.32) 0%, transparent 50%),
+    linear-gradient(135deg, #101B3F 0%, #152861 55%, #1D4ED8 100%);
+  color: #FFFFFF;
+  padding: 5.5rem 0 4.5rem;
+}
+
+.nexus-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(34, 211, 238, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(34, 211, 238, 0.05) 1px, transparent 1px);
+  background-size: 44px 44px;
+  pointer-events: none;
+}
+
+.nexus-hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.nexus-pillars-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.4rem 1rem;
+  border-radius: 50px;
+  background: rgba(34, 211, 238, 0.12);
+  border: 1px solid rgba(34, 211, 238, 0.35);
+  color: var(--nexus-cyan);
+  font-family: var(--font-heading);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.nexus-hero h1 {
+  color: #FFFFFF;
+  font-size: clamp(2.2rem, 4.5vw, 3.5rem);
+  line-height: 1.15;
+}
+
+.nexus-hero-slogan {
+  font-family: var(--font-heading);
+  font-size: clamp(1.15rem, 2vw, 1.45rem);
+  font-weight: 500;
+  color: #E2E8F0;
+}
+
+.nexus-hero-slogan span {
+  color: var(--nexus-cyan);
+}
+
+/* Countdown Timer Boxes */
+.countdown-wrapper {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(72px, 105px));
+  gap: 0.85rem;
+}
+
+.countdown-box {
+  background: rgba(16, 27, 63, 0.65);
+  border: 1px solid rgba(34, 211, 238, 0.28);
+  backdrop-filter: blur(8px);
+  border-radius: var(--radius-card);
+  padding: 0.9rem 0.5rem;
+  text-align: center;
+  transition: var(--transition-base);
+}
+
+.countdown-box:hover {
+  border-color: var(--nexus-cyan);
+  transform: translateY(-3px);
+}
+
+.countdown-number {
+  display: block;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1.85rem;
+  line-height: 1.1;
+  color: var(--nexus-cyan);
+}
+
+.countdown-label {
+  display: block;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: rgba(255, 255, 255, 0.75);
+  margin-top: 0.25rem;
+}
+
+/* Sub-Page Compact Banner */
+.nexus-page-header {
+  background: linear-gradient(135deg, var(--nexus-navy) 0%, #193278 100%);
+  color: #FFFFFF;
+  padding: 3.5rem 0;
+  border-bottom: 3px solid var(--nexus-cyan);
+}
+
+.nexus-page-header h1 {
+  color: #FFFFFF;
+}
+
+/* ==================== 4. CARDS & CONTENT SECTIONS ==================== */
+
+.section-padding {
+  padding: 4.5rem 0;
+}
+
+.section-tag {
+  display: inline-block;
+  font-family: var(--font-heading);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--nexus-blue);
+  background-color: rgba(37, 99, 235, 0.08);
+  padding: 0.3rem 0.85rem;
+  border-radius: 50px;
+  margin-bottom: 0.75rem;
+}
+
+.nexus-card {
+  background-color: var(--nexus-surface);
+  border: 1px solid var(--nexus-border);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+  transition: var(--transition-base);
+  height: 100%;
+}
+
+.nexus-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(37, 99, 235, 0.35);
+  box-shadow: var(--shadow-card-hover);
+}
+
+.nexus-icon-box {
+  width: 48px;
+  height: 48px;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, rgba(37, 99, 235, 0.1), rgba(34, 211, 238, 0.18));
+  color: var(--nexus-blue);
+  font-size: 1.35rem;
+  margin-bottom: 1rem;
+}
+
+/* Speaker & Team Card Images */
+.speaker-img-wrap {
+  position: relative;
+  overflow: hidden;
+  border-top-left-radius: var(--radius-card);
+  border-top-right-radius: var(--radius-card);
+  aspect-ratio: 4 / 3;
+  background-color: #E2E8F0;
+}
+
+.speaker-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.nexus-card:hover .speaker-img-wrap img {
+  transform: scale(1.04);
+}
+
+.stat-number {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 2rem;
+  color: var(--nexus-navy);
+}
+
+/* ==================== 5. AYMEN PAGES (Program, Speakers, Gallery, FAQ) ==================== */
+
+/* Day Switcher Tabs */
+.nexus-pills .nav-link {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  color: var(--nexus-navy);
+  background-color: var(--nexus-surface);
+  border: 1px solid var(--nexus-border);
+  border-radius: var(--radius-btn);
+  margin: 0 0.35rem;
+  padding: 0.65rem 1.4rem;
+  transition: var(--transition-base);
+}
+
+.nexus-pills .nav-link:not(.active):hover {
+  border-color: var(--nexus-blue);
+  color: var(--nexus-blue);
+  background-color: rgba(37, 99, 235, 0.05);
+}
+
+.nexus-pills .nav-link.active {
+  background-color: var(--nexus-navy);
+  border-color: var(--nexus-navy);
+  color: var(--nexus-cyan);
+  box-shadow: 0 6px 16px rgba(16, 27, 63, 0.18);
+}
+
+/* Program Schedule Table */
+.nexus-table-wrap {
+  background-color: var(--nexus-surface);
+  border: 1px solid var(--nexus-border);
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+}
+
+.nexus-table thead {
+  background-color: var(--nexus-navy);
+  color: #FFFFFF;
+  font-family: var(--font-heading);
+}
+
+.nexus-table thead th {
+  border: none;
+  padding: 1rem 1.25rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+
+.nexus-table tbody td {
+  padding: 1rem 1.25rem;
+  border-color: var(--nexus-border);
+  vertical-align: middle;
+}
+
+.session-time {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 0.92rem;
+  color: var(--nexus-navy);
+  white-space: nowrap;
+}
+
+.badge-room {
+  display: inline-block;
+  background-color: var(--nexus-cyan-soft);
+  color: var(--nexus-navy);
+  border: 1px solid rgba(34, 211, 238, 0.45);
+  font-weight: 600;
+  font-size: 0.82rem;
+  padding: 0.4em 0.75em;
+  border-radius: 6px;
+}
+
+/* Session Track Category Badges */
+.badge-track {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 0.22rem 0.6rem;
+  border-radius: 50px;
+}
+
+.track-keynote {
+  background-color: rgba(16, 27, 63, 0.08);
+  color: var(--nexus-navy);
+  border: 1px solid rgba(16, 27, 63, 0.2);
+}
+
+.track-research {
+  background-color: rgba(37, 99, 235, 0.1);
+  color: var(--nexus-blue);
+  border: 1px solid rgba(37, 99, 235, 0.25);
+}
+
+.track-workshop {
+  background-color: rgba(34, 211, 238, 0.16);
+  color: #0E7490;
+  border: 1px solid rgba(34, 211, 238, 0.45);
+}
+
+@media (max-width: 576px) {
+  .nexus-pills {
+    width: 100%;
+  }
+  .nexus-pills .nav-item {
+    flex: 1 1 100%;
+    margin-bottom: 0.4rem;
+  }
+  .nexus-pills .nav-link {
+    width: 100%;
+    margin: 0;
+  }
+}
+
+/* ==================== 6. SHARED FOOTER ==================== */
+
+.nexus-footer {
+  background-color: var(--nexus-navy-deep);
+  color: rgba(255, 255, 255, 0.78);
+  border-top: 1px solid rgba(34, 211, 238, 0.18);
+}
+
+.nexus-footer a {
+  color: rgba(255, 255, 255, 0.75);
+  text-decoration: none;
+  transition: var(--transition-base);
+}
+
+.nexus-footer a:hover {
+  color: var(--nexus-cyan);
+}
+/* FAQ Accordion Styling (Aymen) */
+.nexus-accordion .accordion-item {
+  background-color: var(--nexus-surface);
+  border: 1px solid var(--nexus-border);
+  border-radius: var(--radius-card) !important;
+  margin-bottom: 0.9rem;
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+  transition: var(--transition-base);
+}
+
+.nexus-accordion .accordion-item:hover {
+  border-color: rgba(37, 99, 235, 0.35);
+}
+
+.nexus-accordion .accordion-button {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 1.05rem;
+  color: var(--nexus-navy);
+  background-color: var(--nexus-surface);
+  padding: 1.2rem 1.4rem;
+  box-shadow: none;
+}
+
+.nexus-accordion .accordion-button:not(.collapsed) {
+  background-color: var(--nexus-navy);
+  color: #FFFFFF;
+}
+
+.nexus-accordion .accordion-button:not(.collapsed) i {
+  color: var(--nexus-cyan) !important;
+}
+
+.nexus-accordion .accordion-button:not(.collapsed)::after {
+  filter: brightness(0) invert(1);
+}
+
+.nexus-accordion .accordion-body {
+  padding: 1.25rem 1.4rem;
+  background-color: var(--nexus-surface);
+  border-top: 1px solid var(--nexus-border);
+  line-height: 1.7;
+}
+
+/* ==================== 7. AHMED PAGES (About, Team, Venue) ==================== */
+/* Add custom styles for About, Team, and Venue below */
+
+/* ==================== 8. ABDALLAH PAGES (Registration, Contact, Login, Dashboard) ==================== */
+/* Add custom styles for Forms and Dashboard below */
