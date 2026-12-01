@@ -2,71 +2,566 @@
 <html lang="en">
 
 <head>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Login</title>
+    <title>Organizer Login | NEXUS Conference</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <!-- Shared NEXUS CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <!-- Page-Specific CSS -->
+    <link rel="stylesheet" href="assets/css/abdallah.css">
+
 </head>
 
 <body>
 
-<header>
-    <p>Home / Login</p>
 
-    <h1>Login to TechConf</h1>
+<!-- =====================================================
+     SHARED NAVBAR
+===================================================== -->
 
-    <p>
-        Please enter your email and password to access
-        the organizer dashboard.
-    </p>
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="index.html">
+            NEXUS Conference
+        </a>
+
+
+        <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#mainNav"
+                aria-controls="mainNav"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+
+        <div class="collapse navbar-collapse" id="mainNav">
+
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">About</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="program.html">Program</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="speakers.html">Speakers</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="team.html">Team</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="venue.html">Venue</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="gallery.html">Gallery</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="faq.html">FAQ</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact</a>
+                </li>
+
+            </ul>
+
+
+            <div class="d-flex gap-2">
+
+                <a href="registration.html"
+                   class="btn btn-primary btn-sm">
+                    Register
+                </a>
+
+                <a href="login.html"
+                   class="btn btn-outline-light btn-sm"
+                   aria-current="page">
+                    Organizer Login
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</nav>
+
+
+<!-- =====================================================
+     LOGIN HERO
+===================================================== -->
+
+<header class="login-hero">
+
+    <div class="container">
+
+        <nav class="login-breadcrumb" aria-label="Breadcrumb">
+
+            <a href="index.html">Home</a>
+
+            <span>/</span>
+
+            <span aria-current="page">Organizer Login</span>
+
+        </nav>
+
+
+        <div class="login-hero-content">
+
+            <span class="login-hero-label">
+                NEXUS ORGANIZER PORTAL
+            </span>
+
+            <h1>Welcome Back</h1>
+
+            <p>
+                Access your organizer account and manage
+                NEXUS Conference activities.
+            </p>
+
+        </div>
+
+    </div>
+
 </header>
+
+
+<!-- =====================================================
+     LOGIN MAIN SECTION
+===================================================== -->
 
 <main>
 
-    <section>
+    <section class="login-section">
 
-        <h2>Welcome Back!</h2>
+        <div class="container">
 
-        <form action="#" method="post">
 
-            <div>
-                <label for="email">Email</label>
+            <!-- SECTION INTRODUCTION -->
 
-                <input
-                        type="email"
-                        name="email"
-                        id="email"
-                        placeholder="Enter your email"
-                        autocomplete="email"
-                        required
-                >
+            <div class="login-section-heading">
+
+                <span class="section-subtitle">
+                    ORGANIZER ACCESS
+                </span>
+
+                <h2>Manage Your Conference</h2>
+
+                <p>
+                    Sign in to access the NEXUS Conference
+                    organizer dashboard.
+                </p>
+
             </div>
 
-            <div>
-                <label for="password">Password</label>
 
-                <input
-                        type="password"
-                        name="password"
-                        id="password"
-                        placeholder="Enter your password"
-                        autocomplete="current-password"
-                        required
-                >
+            <!-- LOGIN LAYOUT -->
+
+            <div class="login-layout">
+
+
+                <!-- =====================================
+                     LEFT SIDE: INFORMATION PANEL
+                ====================================== -->
+
+                <aside class="login-info-panel">
+
+
+                    <div class="login-info-content">
+
+                        <span class="login-info-label">
+                            NEXUS CONFERENCE
+                        </span>
+
+                        <h2>
+                            Bringing Ideas
+                            Together.
+                        </h2>
+
+                        <p>
+                            Your central place to coordinate
+                            conference activities, manage
+                            registrations, and organize event
+                            information.
+                        </p>
+
+
+                        <!-- ORGANIZER FEATURES -->
+
+                        <div class="login-features">
+
+
+                            <div class="login-feature">
+
+                                <span class="login-feature-icon">
+                                    ✓
+                                </span>
+
+                                <div>
+
+                                    <h3>Registration Management</h3>
+
+                                    <p>
+                                        Access and manage participant
+                                        registrations.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="login-feature">
+
+                                <span class="login-feature-icon">
+                                    ✓
+                                </span>
+
+                                <div>
+
+                                    <h3>Conference Organization</h3>
+
+                                    <p>
+                                        Keep conference information
+                                        organized.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="login-feature">
+
+                                <span class="login-feature-icon">
+                                    ✓
+                                </span>
+
+                                <div>
+
+                                    <h3>Event Coordination</h3>
+
+                                    <p>
+                                        Coordinate conference
+                                        activities and sessions.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+
+                        </div>
+
+
+                        <!-- BOTTOM MESSAGE -->
+
+                        <div class="login-info-bottom">
+
+                            <p>
+                                SCIENCE · TECHNOLOGY · INNOVATION
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- DECORATION -->
+
+                    <div class="login-info-decoration">
+                        N
+                    </div>
+
+
+                </aside>
+
+
+                <!-- =====================================
+                     RIGHT SIDE: LOGIN FORM
+                ====================================== -->
+
+                <section class="login-card">
+
+
+                    <!-- LOGIN FORM HEADING -->
+
+                    <div class="login-card-heading">
+
+                        <div class="login-card-icon">
+                            N
+                        </div>
+
+                        <h2>Welcome Back!</h2>
+
+                        <p>
+                            Enter your credentials to access
+                            your organizer account.
+                        </p>
+
+                    </div>
+
+
+                    <!-- LOGIN FORM -->
+
+                    <form action="#"
+                          method="post"
+                          class="login-form">
+
+
+                        <!-- EMAIL -->
+
+                        <div class="form-group">
+
+                            <label for="email">
+                                Email Address
+                            </label>
+
+                            <input
+                                    type="email"
+                                    name="email"
+                                    id="email"
+                                    placeholder="Enter your email"
+                                    autocomplete="username"
+                                    required
+                            >
+
+                        </div>
+
+
+                        <!-- PASSWORD -->
+
+                        <div class="form-group">
+
+                            <label for="password">
+                                Password
+                            </label>
+
+
+                            <div class="login-password-wrapper">
+
+                                <input
+                                        type="password"
+                                        name="password"
+                                        id="password"
+                                        placeholder="Enter your password"
+                                        autocomplete="current-password"
+                                        required
+                                >
+
+                                <button type="button"
+                                        class="password-toggle"
+                                        id="passwordToggle"
+                                        aria-controls="password"
+                                        aria-pressed="false">
+
+                                    Show
+
+                                </button>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- FORGOT PASSWORD -->
+
+                        <div class="login-options">
+
+                            <a href="#" class="forgot-password">
+                                Forgot your password?
+                            </a>
+
+                        </div>
+
+
+                        <!-- SUBMIT BUTTON -->
+
+                        <button type="submit"
+                                class="btn btn-primary login-submit">
+
+                            LOG IN TO YOUR ACCOUNT
+
+                            <span aria-hidden="true">→</span>
+
+                        </button>
+
+
+                    </form>
+
+
+                    <!-- LOGIN CARD BOTTOM -->
+
+                    <div class="login-card-bottom">
+
+                        <p>
+                            Authorized organizers only.
+                        </p>
+
+                    </div>
+
+
+                </section>
+
+
             </div>
 
-            <button type="submit">
-                LOG IN TO YOUR ACCOUNT
-            </button>
-
-        </form>
-
-        <p>
-            <a href="#">Forgot your password?</a>
-        </p>
+        </div>
 
     </section>
 
 </main>
+
+
+<!-- =====================================================
+     SHARED FOOTER
+===================================================== -->
+
+<footer class="site-footer">
+
+    <div class="container">
+
+        <div class="footer-inner">
+
+
+            <!-- BRAND -->
+
+            <div class="footer-brand">
+
+                <h3>NEXUS Conference</h3>
+
+                <p>
+                    Connecting Research. Shaping Tomorrow.
+                    <br>
+                    Science · Technology · Innovation
+                </p>
+
+            </div>
+
+
+            <!-- QUICK LINKS -->
+
+            <div class="footer-column">
+
+                <h4>Quick Links</h4>
+
+                <ul class="footer-links">
+
+                    <li><a href="index.html">Home</a></li>
+
+                    <li><a href="about.html">About Us</a></li>
+
+                    <li><a href="program.html">Program</a></li>
+
+                    <li><a href="speakers.html">Speakers</a></li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- SUPPORT -->
+
+            <div class="footer-column">
+
+                <h4>Support</h4>
+
+                <ul class="footer-links">
+
+                    <li><a href="faq.html">FAQs</a></li>
+
+                    <li><a href="contact.html">Contact Us</a></li>
+
+                    <li><a href="registration.html">Registration</a></li>
+
+                    <li><a href="login.html">Organizer Login</a></li>
+
+                </ul>
+
+            </div>
+
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 NEXUS Conference. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+<!-- =====================================================
+     JAVASCRIPT
+===================================================== -->
+
+<script>
+
+    // Show or hide the password.
+
+    const passwordInput = document.getElementById("password");
+
+    const passwordToggle = document.getElementById("passwordToggle");
+
+
+    passwordToggle.addEventListener("click", function () {
+
+        const isPasswordHidden = passwordInput.type === "password";
+
+        passwordInput.type = isPasswordHidden ? "text" : "password";
+
+        passwordToggle.textContent = isPasswordHidden ? "Hide" : "Show";
+
+        passwordToggle.setAttribute(
+            "aria-pressed",
+            String(isPasswordHidden)
+        );
+
+    });
+
+</script>
+
+
+<!-- Bootstrap JavaScript -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
 </body>
+
 </html>
+
+
+
