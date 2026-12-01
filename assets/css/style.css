@@ -1,1420 +1,557 @@
-/* =====================================================
-   NEXUS CONFERENCE
-   GLOBAL DESIGN SYSTEM
-   Modern Academic + Technology
-===================================================== */
-
-
-/* =====================================================
-   1. GOOGLE FONTS
-===================================================== */
-
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
-
-
-/* =====================================================
-   2. CSS VARIABLES
-===================================================== */
+/* ==========================================================================
+   NEXUS CONFERENCE — COMPLETE STYLESHEET
+   ========================================================================== */
 
 :root {
+  /* Brand Color Palette */
+  --nexus-navy: #101B3F;        /* Primary: Deep Navy */
+  --nexus-navy-deep: #0B132D;   /* Darker Navy for Footer/Depth */
+  --nexus-blue: #2563EB;        /* Secondary: Electric Blue */
+  --nexus-blue-dark: #1D4ED8;   /* Hover Electric Blue */
+  --nexus-cyan: #22D3EE;        /* Accent: Cyan */
+  --nexus-cyan-soft: rgba(34, 211, 238, 0.14);
 
-    /* BRAND COLORS */
+  /* Neutral & Surface Colors */
+  --nexus-bg: #F8FAFC;          /* Background: Off White */
+  --nexus-surface: #FFFFFF;     /* Surface: White */
+  --nexus-text-main: #0F172A;   /* Primary Dark Text */
+  --nexus-text-muted: #64748B;  /* Secondary Text: Slate Gray */
+  --nexus-border: #E2E8F0;      /* Subtle Card & Table Border */
 
-    --primary-color: #101B3F;
-    --secondary-color: #2563EB;
-    --accent-color: #22D3EE;
+  /* Typography */
+  --font-heading: 'Space Grotesk', sans-serif;
+  --font-body: 'Inter', sans-serif;
 
-    /* BACKGROUND COLORS */
-
-    --background-color: #F8FAFC;
-    --white-color: #FFFFFF;
-
-    /* TEXT COLORS */
-
-    --text-color: #1E293B;
-    --secondary-text-color: #64748B;
-
-    /* BORDER COLORS */
-
-    --border-color: #E2E8F0;
-
-    /* EXTRA COLORS */
-
-    --success-color: #16A34A;
-    --error-color: #DC2626;
-    --warning-color: #D97706;
-
-    /* TYPOGRAPHY */
-
-    --heading-font: 'Space Grotesk', sans-serif;
-    --body-font: 'Inter', sans-serif;
-
-    /* FONT SIZES */
-
-    --font-xs: 0.75rem;
-    --font-sm: 0.875rem;
-    --font-md: 1rem;
-    --font-lg: 1.125rem;
-    --font-xl: 1.25rem;
-
-    /* SPACING */
-
-    --spacing-xs: 0.5rem;
-    --spacing-sm: 1rem;
-    --spacing-md: 1.5rem;
-    --spacing-lg: 2rem;
-    --spacing-xl: 3rem;
-    --spacing-2xl: 4rem;
-
-    /* BORDER RADIUS */
-
-    --radius-sm: 6px;
-    --radius-md: 10px;
-    --radius-lg: 16px;
-    --radius-xl: 24px;
-
-    /* SHADOWS */
-
-    --shadow-sm: 0 2px 8px rgba(16, 27, 63, 0.05);
-
-    --shadow-md: 0 5px 20px rgba(16, 27, 63, 0.08);
-
-    --shadow-lg: 0 12px 35px rgba(16, 27, 63, 0.12);
-
-    /* TRANSITIONS */
-
-    --transition: all 0.3s ease;
-
-    /* LAYOUT */
-
-    --container-width: 1180px;
-
+  /* Radii & Shadows */
+  --radius-card: 12px;
+  --radius-btn: 8px;
+  --shadow-card: 0 4px 20px rgba(16, 27, 63, 0.05);
+  --shadow-card-hover: 0 12px 28px rgba(37, 99, 235, 0.12);
+  --transition-base: all 0.25s ease;
 }
 
-
-/* =====================================================
-   3. CSS RESET
-===================================================== */
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-html {
-    scroll-behavior: smooth;
-    scroll-padding-top: 90px;
-}
+/* ==================== 1. GLOBAL BASE, TYPOGRAPHY & BUTTONS ==================== */
 
 body {
-    font-family: var(--body-font);
-
-    font-size: var(--font-md);
-
-    color: var(--text-color);
-
-    background-color: var(--background-color);
-
-    line-height: 1.6;
-
-    min-height: 100vh;
-
-    overflow-x: hidden;
+  font-family: var(--font-body);
+  background-color: var(--nexus-bg);
+  color: var(--nexus-text-main);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
 }
 
-button,
-input,
-textarea,
-select {
-    font: inherit;
+h1, h2, h3, h4, h5, h6,
+.font-heading {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--nexus-navy);
 }
 
-button {
-    cursor: pointer;
+.text-slate {
+  color: var(--nexus-text-muted) !important;
 }
 
-img {
-    max-width: 100%;
-    display: block;
+.text-cyan {
+  color: var(--nexus-cyan) !important;
 }
 
-a {
-    color: inherit;
-    text-decoration: none;
+.text-electric {
+  color: var(--nexus-blue) !important;
 }
 
-ul,
-ol {
-    list-style-position: inside;
+.bg-navy {
+  background-color: var(--nexus-navy) !important;
 }
 
-
-/* =====================================================
-   4. TYPOGRAPHY
-===================================================== */
-
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
-    font-family: var(--heading-font);
-
-    color: var(--primary-color);
-
-    font-weight: 700;
-
-    line-height: 1.2;
+.bg-offwhite {
+  background-color: var(--nexus-bg) !important;
 }
 
-h1 {
-    font-size: clamp(2.25rem, 5vw, 3.5rem);
+/* Buttons (Inter SemiBold) */
+.btn {
+  font-family: var(--font-body);
+  font-weight: 600;
+  border-radius: var(--radius-btn);
+  padding: 0.6rem 1.35rem;
+  transition: var(--transition-base);
 }
 
-h2 {
-    font-size: clamp(1.75rem, 3.5vw, 2.5rem);
+.btn-nexus-primary {
+  background-color: var(--nexus-blue);
+  border: 1px solid var(--nexus-blue);
+  color: #FFFFFF;
 }
 
-h3 {
-    font-size: 1.5rem;
+.btn-nexus-primary:hover {
+  background-color: var(--nexus-blue-dark);
+  border-color: var(--nexus-blue-dark);
+  color: #FFFFFF;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(37, 99, 235, 0.35);
 }
 
-h4 {
-    font-size: 1.25rem;
+.btn-nexus-cyan {
+  background-color: var(--nexus-cyan);
+  border: 1px solid var(--nexus-cyan);
+  color: var(--nexus-navy);
+  font-weight: 700;
 }
 
-p {
-    color: var(--secondary-text-color);
-
-    margin-bottom: 1rem;
+.btn-nexus-cyan:hover {
+  background-color: #06B6D4;
+  border-color: #06B6D4;
+  color: var(--nexus-navy);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(34, 211, 238, 0.35);
 }
 
-strong {
-    font-weight: 700;
+.btn-nexus-outline-light {
+  background-color: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: #FFFFFF;
 }
 
-small {
-    font-size: var(--font-sm);
+.btn-nexus-outline-light:hover {
+  background-color: rgba(34, 211, 238, 0.12);
+  border-color: var(--nexus-cyan);
+  color: var(--nexus-cyan);
 }
 
+/* ==================== 2. SHARED NAVBAR & BRAND LOGO ==================== */
 
-/* =====================================================
-   5. CONTAINER
-===================================================== */
-
-.container {
-
-    width: min(100% - 2rem, var(--container-width));
-
-    margin: 0 auto;
-
+.nexus-navbar {
+  background-color: rgba(16, 27, 63, 0.96);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(34, 211, 238, 0.15);
+  padding: 0.85rem 0;
 }
 
-
-/* =====================================================
-   6. GENERAL SECTIONS
-===================================================== */
-
-.section {
-
-    padding: 5rem 0;
-
+.nexus-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  text-decoration: none;
 }
 
-.section-small {
-
-    padding: 3rem 0;
-
+.nexus-brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.05;
 }
 
-.section-large {
-
-    padding: 7rem 0;
-
+.nexus-brand-title {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1.35rem;
+  letter-spacing: 0.06em;
+  color: #FFFFFF;
 }
 
-.section-light {
-
-    background-color: var(--background-color);
-
+.nexus-brand-sub {
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  color: var(--nexus-cyan);
+  text-transform: uppercase;
 }
 
-.section-white {
-
-    background-color: var(--white-color);
-
+.nexus-navbar .nav-link {
+  color: rgba(255, 255, 255, 0.8);
+  font-weight: 500;
+  font-size: 0.92rem;
+  padding: 0.5rem 0.85rem;
+  border-radius: 6px;
+  transition: var(--transition-base);
 }
 
-.section-dark {
-
-    background-color: var(--primary-color);
-
+.nexus-navbar .nav-link:hover,
+.nexus-navbar .nav-link.active {
+  color: var(--nexus-cyan);
+  background-color: rgba(34, 211, 238, 0.08);
 }
 
-.section-dark h1,
-.section-dark h2,
-.section-dark h3,
-.section-dark p {
-
-    color: var(--white-color);
-
+@keyframes nodePulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.55; }
 }
 
-
-/* =====================================================
-   7. SECTION HEADINGS
-===================================================== */
-
-.section-heading {
-
-    text-align: center;
-
-    max-width: 750px;
-
-    margin: 0 auto 3rem;
-
+.logo-node {
+  animation: nodePulse 2.8s infinite ease-in-out;
 }
 
-.section-heading h2 {
+/* ==================== 3. HERO & SUB-PAGE HEADERS ==================== */
 
-    margin-bottom: 1rem;
-
+.nexus-hero {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 82% 20%, rgba(34, 211, 238, 0.18) 0%, transparent 42%),
+    radial-gradient(circle at 18% 85%, rgba(37, 99, 235, 0.32) 0%, transparent 50%),
+    linear-gradient(135deg, #101B3F 0%, #152861 55%, #1D4ED8 100%);
+  color: #FFFFFF;
+  padding: 5.5rem 0 4.5rem;
 }
 
-.section-heading p {
-
-    font-size: var(--font-lg);
-
-    max-width: 650px;
-
-    margin: 0 auto;
-
+.nexus-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(34, 211, 238, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(34, 211, 238, 0.05) 1px, transparent 1px);
+  background-size: 44px 44px;
+  pointer-events: none;
 }
 
-.section-subtitle {
-
-    display: inline-block;
-
-    color: var(--secondary-color);
-
-    font-size: var(--font-sm);
-
-    font-weight: 700;
-
-    text-transform: uppercase;
-
-    letter-spacing: 2px;
-
-    margin-bottom: 1rem;
-
+.nexus-hero-content {
+  position: relative;
+  z-index: 2;
 }
 
-.section-description {
-
-    color: var(--secondary-text-color);
-
-    font-size: var(--font-lg);
-
-    line-height: 1.8;
-
+.nexus-pillars-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.4rem 1rem;
+  border-radius: 50px;
+  background: rgba(34, 211, 238, 0.12);
+  border: 1px solid rgba(34, 211, 238, 0.35);
+  color: var(--nexus-cyan);
+  font-family: var(--font-heading);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
 }
 
-
-/* =====================================================
-   8. LINKS
-===================================================== */
-
-.link {
-
-    color: var(--secondary-color);
-
-    font-weight: 600;
-
-    transition: var(--transition);
-
+.nexus-hero h1 {
+  color: #FFFFFF;
+  font-size: clamp(2.2rem, 4.5vw, 3.5rem);
+  line-height: 1.15;
 }
 
-.link:hover {
-
-    color: var(--primary-color);
-
+.nexus-hero-slogan {
+  font-family: var(--font-heading);
+  font-size: clamp(1.15rem, 2vw, 1.45rem);
+  font-weight: 500;
+  color: #E2E8F0;
 }
 
-
-/* =====================================================
-   9. BUTTONS
-===================================================== */
-
-.btn,
-button[type="submit"],
-input[type="submit"] {
-
-    display: inline-flex;
-
-    align-items: center;
-
-    justify-content: center;
-
-    gap: 0.5rem;
-
-    padding: 0.85rem 1.75rem;
-
-    border: none;
-
-    border-radius: var(--radius-md);
-
-    font-family: var(--body-font);
-
-    font-size: var(--font-md);
-
-    font-weight: 600;
-
-    cursor: pointer;
-
-    transition: var(--transition);
-
+.nexus-hero-slogan span {
+  color: var(--nexus-cyan);
 }
 
-
-/* PRIMARY BUTTON */
-
-.btn-primary,
-button[type="submit"],
-input[type="submit"] {
-
-    background-color: var(--secondary-color);
-
-    color: var(--white-color);
-
+/* Countdown Timer Boxes */
+.countdown-wrapper {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(72px, 105px));
+  gap: 0.85rem;
 }
 
-.btn-primary:hover,
-button[type="submit"]:hover,
-input[type="submit"]:hover {
-
-    background-color: var(--primary-color);
-
-    transform: translateY(-2px);
-
-    box-shadow: var(--shadow-md);
-
+.countdown-box {
+  background: rgba(16, 27, 63, 0.65);
+  border: 1px solid rgba(34, 211, 238, 0.28);
+  backdrop-filter: blur(8px);
+  border-radius: var(--radius-card);
+  padding: 0.9rem 0.5rem;
+  text-align: center;
+  transition: var(--transition-base);
 }
 
-
-/* SECONDARY BUTTON */
-
-.btn-secondary {
-
-    background-color: var(--primary-color);
-
-    color: var(--white-color);
-
+.countdown-box:hover {
+  border-color: var(--nexus-cyan);
+  transform: translateY(-3px);
 }
 
-.btn-secondary:hover {
-
-    background-color: var(--secondary-color);
-
-    transform: translateY(-2px);
-
+.countdown-number {
+  display: block;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1.85rem;
+  line-height: 1.1;
+  color: var(--nexus-cyan);
 }
 
-
-/* OUTLINE BUTTON */
-
-.btn-outline {
-
-    background-color: transparent;
-
-    color: var(--secondary-color);
-
-    border: 2px solid var(--secondary-color);
-
+.countdown-label {
+  display: block;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: rgba(255, 255, 255, 0.75);
+  margin-top: 0.25rem;
 }
 
-.btn-outline:hover {
-
-    background-color: var(--secondary-color);
-
-    color: var(--white-color);
-
+/* Sub-Page Compact Banner */
+.nexus-page-header {
+  background: linear-gradient(135deg, var(--nexus-navy) 0%, #193278 100%);
+  color: #FFFFFF;
+  padding: 3.5rem 0;
+  border-bottom: 3px solid var(--nexus-cyan);
 }
 
-
-/* CYAN BUTTON */
-
-.btn-accent {
-
-    background-color: var(--accent-color);
-
-    color: var(--primary-color);
-
+.nexus-page-header h1 {
+  color: #FFFFFF;
 }
 
-.btn-accent:hover {
+/* ==================== 4. CARDS & CONTENT SECTIONS ==================== */
 
-    background-color: var(--secondary-color);
-
-    color: var(--white-color);
-
+.section-padding {
+  padding: 4.5rem 0;
 }
 
-
-/* DISABLED BUTTON */
-
-button:disabled,
-.btn:disabled {
-
-    opacity: 0.5;
-
-    cursor: not-allowed;
-
-    transform: none;
-
+.section-tag {
+  display: inline-block;
+  font-family: var(--font-heading);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--nexus-blue);
+  background-color: rgba(37, 99, 235, 0.08);
+  padding: 0.3rem 0.85rem;
+  border-radius: 50px;
+  margin-bottom: 0.75rem;
 }
 
+.nexus-card {
+  background-color: var(--nexus-surface);
+  border: 1px solid var(--nexus-border);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+  transition: var(--transition-base);
+  height: 100%;
+}
 
-/* =====================================================
-   10. NAVIGATION
-===================================================== */
+.nexus-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(37, 99, 235, 0.35);
+  box-shadow: var(--shadow-card-hover);
+}
 
-.site-header {
+.nexus-icon-box {
+  width: 48px;
+  height: 48px;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, rgba(37, 99, 235, 0.1), rgba(34, 211, 238, 0.18));
+  color: var(--nexus-blue);
+  font-size: 1.35rem;
+  margin-bottom: 1rem;
+}
 
+/* Speaker & Team Card Images */
+.speaker-img-wrap {
+  position: relative;
+  overflow: hidden;
+  border-top-left-radius: var(--radius-card);
+  border-top-right-radius: var(--radius-card);
+  aspect-ratio: 4 / 3;
+  background-color: #E2E8F0;
+}
+
+.speaker-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.nexus-card:hover .speaker-img-wrap img {
+  transform: scale(1.04);
+}
+
+.stat-number {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 2rem;
+  color: var(--nexus-navy);
+}
+
+/* ==================== 5. AYMEN PAGES (Program, Speakers, Gallery, FAQ) ==================== */
+
+/* Day Switcher Tabs */
+.nexus-pills .nav-link {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  color: var(--nexus-navy);
+  background-color: var(--nexus-surface);
+  border: 1px solid var(--nexus-border);
+  border-radius: var(--radius-btn);
+  margin: 0 0.35rem;
+  padding: 0.65rem 1.4rem;
+  transition: var(--transition-base);
+}
+
+.nexus-pills .nav-link:not(.active):hover {
+  border-color: var(--nexus-blue);
+  color: var(--nexus-blue);
+  background-color: rgba(37, 99, 235, 0.05);
+}
+
+.nexus-pills .nav-link.active {
+  background-color: var(--nexus-navy);
+  border-color: var(--nexus-navy);
+  color: var(--nexus-cyan);
+  box-shadow: 0 6px 16px rgba(16, 27, 63, 0.18);
+}
+
+/* Program Schedule Table */
+.nexus-table-wrap {
+  background-color: var(--nexus-surface);
+  border: 1px solid var(--nexus-border);
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+}
+
+.nexus-table thead {
+  background-color: var(--nexus-navy);
+  color: #FFFFFF;
+  font-family: var(--font-heading);
+}
+
+.nexus-table thead th {
+  border: none;
+  padding: 1rem 1.25rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+
+.nexus-table tbody td {
+  padding: 1rem 1.25rem;
+  border-color: var(--nexus-border);
+  vertical-align: middle;
+}
+
+.session-time {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 0.92rem;
+  color: var(--nexus-navy);
+  white-space: nowrap;
+}
+
+.badge-room {
+  display: inline-block;
+  background-color: var(--nexus-cyan-soft);
+  color: var(--nexus-navy);
+  border: 1px solid rgba(34, 211, 238, 0.45);
+  font-weight: 600;
+  font-size: 0.82rem;
+  padding: 0.4em 0.75em;
+  border-radius: 6px;
+}
+
+/* Session Track Category Badges */
+.badge-track {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 0.22rem 0.6rem;
+  border-radius: 50px;
+}
+
+.track-keynote {
+  background-color: rgba(16, 27, 63, 0.08);
+  color: var(--nexus-navy);
+  border: 1px solid rgba(16, 27, 63, 0.2);
+}
+
+.track-research {
+  background-color: rgba(37, 99, 235, 0.1);
+  color: var(--nexus-blue);
+  border: 1px solid rgba(37, 99, 235, 0.25);
+}
+
+.track-workshop {
+  background-color: rgba(34, 211, 238, 0.16);
+  color: #0E7490;
+  border: 1px solid rgba(34, 211, 238, 0.45);
+}
+
+@media (max-width: 576px) {
+  .nexus-pills {
     width: 100%;
-
-    background-color: var(--white-color);
-
-    box-shadow: var(--shadow-sm);
-
-    position: relative;
-
-    z-index: 100;
-
-}
-
-.navbar {
-
-    min-height: 80px;
-
-    display: flex;
-
-    align-items: center;
-
-    justify-content: space-between;
-
-    gap: 2rem;
-
-}
-
-
-/* BRAND / LOGO */
-
-.nav-brand {
-
-    display: flex;
-
-    align-items: center;
-
-    gap: 0.75rem;
-
-    color: var(--primary-color);
-
-    font-family: var(--heading-font);
-
-    font-size: 1.5rem;
-
-    font-weight: 700;
-
-}
-
-.nav-brand img {
-
-    width: 45px;
-
-    height: 45px;
-
-    object-fit: contain;
-
-}
-
-
-/* NAVIGATION LINKS */
-
-.nav-links {
-
-    display: flex;
-
-    align-items: center;
-
-    justify-content: center;
-
-    gap: 2rem;
-
-    list-style: none;
-
-}
-
-.nav-links a {
-
-    color: var(--primary-color);
-
-    font-size: var(--font-sm);
-
-    font-weight: 600;
-
-    position: relative;
-
-    transition: var(--transition);
-
-}
-
-.nav-links a:hover {
-
-    color: var(--secondary-color);
-
-}
-
-
-/* ACTIVE NAVIGATION LINK */
-
-.nav-links a.active,
-.nav-links a[aria-current="page"] {
-
-    color: var(--secondary-color);
-
-}
-
-
-/* NAVIGATION ACTIONS */
-
-.nav-actions {
-
-    display: flex;
-
-    align-items: center;
-
-    gap: 1rem;
-
-}
-
-
-/* =====================================================
-   11. CARDS
-===================================================== */
-
-.card {
-
-    background-color: var(--white-color);
-
-    border: 1px solid var(--border-color);
-
-    border-radius: var(--radius-lg);
-
-    padding: 2rem;
-
-    box-shadow: var(--shadow-sm);
-
-    transition: var(--transition);
-
-}
-
-.card:hover {
-
-    transform: translateY(-5px);
-
-    box-shadow: var(--shadow-md);
-
-}
-
-.card h3 {
-
-    margin-bottom: 1rem;
-
-}
-
-.card p {
-
-    margin-bottom: 0;
-
-}
-
-.card-image {
-
+  }
+  .nexus-pills .nav-item {
+    flex: 1 1 100%;
+    margin-bottom: 0.4rem;
+  }
+  .nexus-pills .nav-link {
     width: 100%;
-
-    height: 220px;
-
-    object-fit: cover;
-
-    border-radius: var(--radius-md);
-
-    margin-bottom: 1.5rem;
-
-}
-
-
-/* =====================================================
-   12. BADGES
-===================================================== */
-
-.badge {
-
-    display: inline-block;
-
-    padding: 0.35rem 0.85rem;
-
-    border-radius: 50px;
-
-    font-size: var(--font-xs);
-
-    font-weight: 700;
-
-}
-
-.badge-primary {
-
-    background-color: #DBEAFE;
-
-    color: var(--secondary-color);
-
-}
-
-.badge-cyan {
-
-    background-color: #CFFAFE;
-
-    color: var(--primary-color);
-
-}
-
-.badge-success {
-
-    background-color: #DCFCE7;
-
-    color: var(--success-color);
-
-}
-
-.badge-warning {
-
-    background-color: #FEF3C7;
-
-    color: var(--warning-color);
-
-}
-
-
-/* =====================================================
-   13. FORMS
-===================================================== */
-
-.form-group {
-
-    display: flex;
-
-    flex-direction: column;
-
-    gap: 0.5rem;
-
-    margin-bottom: 1.5rem;
-
-}
-
-.form-group label {
-
-    color: var(--primary-color);
-
-    font-size: var(--font-sm);
-
-    font-weight: 600;
-
-}
-
-
-/* INPUTS */
-
-input,
-textarea,
-select {
-
-    width: 100%;
-
-    padding: 0.9rem 1rem;
-
-    border: 1px solid var(--border-color);
-
-    border-radius: var(--radius-md);
-
-    background-color: var(--white-color);
-
-    color: var(--text-color);
-
-    outline: none;
-
-    transition: var(--transition);
-
-}
-
-input::placeholder,
-textarea::placeholder {
-
-    color: #94A3B8;
-
-}
-
-input:focus,
-textarea:focus,
-select:focus {
-
-    border-color: var(--secondary-color);
-
-    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
-
-}
-
-
-/* TEXTAREA */
-
-textarea {
-
-    resize: vertical;
-
-    min-height: 120px;
-
-}
-
-
-/* CHECKBOX AND RADIO */
-
-input[type="checkbox"],
-input[type="radio"] {
-
-    width: auto;
-
-    accent-color: var(--secondary-color);
-
-}
-
-
-/* =====================================================
-   14. GRID SYSTEM
-===================================================== */
-
-.grid-2 {
-
-    display: grid;
-
-    grid-template-columns: repeat(2, 1fr);
-
-    gap: 2rem;
-
-}
-
-.grid-3 {
-
-    display: grid;
-
-    grid-template-columns: repeat(3, 1fr);
-
-    gap: 2rem;
-
-}
-
-.grid-4 {
-
-    display: grid;
-
-    grid-template-columns: repeat(4, 1fr);
-
-    gap: 1.5rem;
-
-}
-
-
-/* =====================================================
-   15. FLEX UTILITIES
-===================================================== */
-
-.flex {
-
-    display: flex;
-
-}
-
-.flex-center {
-
-    display: flex;
-
-    align-items: center;
-
-    justify-content: center;
-
-}
-
-.flex-between {
-
-    display: flex;
-
-    align-items: center;
-
-    justify-content: space-between;
-
-}
-
-.flex-column {
-
-    display: flex;
-
-    flex-direction: column;
-
-}
-
-
-/* =====================================================
-   16. TEXT UTILITIES
-===================================================== */
-
-.text-center {
-
-    text-align: center;
-
-}
-
-.text-left {
-
-    text-align: left;
-
-}
-
-.text-right {
-
-    text-align: right;
-
-}
-
-.text-primary {
-
-    color: var(--primary-color);
-
-}
-
-.text-secondary {
-
-    color: var(--secondary-color);
-
-}
-
-.text-accent {
-
-    color: var(--accent-color);
-
-}
-
-.text-muted {
-
-    color: var(--secondary-text-color);
-
-}
-
-.text-white {
-
-    color: var(--white-color);
-
-}
-
-
-/* =====================================================
-   17. BACKGROUND UTILITIES
-===================================================== */
-
-.bg-primary {
-
-    background-color: var(--primary-color);
-
-}
-
-.bg-secondary {
-
-    background-color: var(--secondary-color);
-
-}
-
-.bg-accent {
-
-    background-color: var(--accent-color);
-
-}
-
-.bg-white {
-
-    background-color: var(--white-color);
-
-}
-
-.bg-light {
-
-    background-color: var(--background-color);
-
-}
-
-
-/* =====================================================
-   18. SPACING UTILITIES
-===================================================== */
-
-.mt-1 {
-    margin-top: 0.5rem;
-}
-
-.mt-2 {
-    margin-top: 1rem;
-}
-
-.mt-3 {
-    margin-top: 1.5rem;
-}
-
-.mt-4 {
-    margin-top: 2rem;
-}
-
-.mb-1 {
-    margin-bottom: 0.5rem;
-}
-
-.mb-2 {
-    margin-bottom: 1rem;
-}
-
-.mb-3 {
-    margin-bottom: 1.5rem;
-}
-
-.mb-4 {
-    margin-bottom: 2rem;
-}
-
-
-/* =====================================================
-   19. FOOTER
-===================================================== */
-
-.site-footer {
-
-    background-color: var(--primary-color);
-
-    color: var(--white-color);
-
-    padding: 4rem 0 1.5rem;
-
-}
-
-.footer-inner {
-
-    display: grid;
-
-    grid-template-columns: 2fr 1fr 1fr;
-
-    gap: 3rem;
-
-    margin-bottom: 3rem;
-
-}
-
-.footer-brand h3 {
-
-    color: var(--white-color);
-
-    margin-bottom: 1rem;
-
-}
-
-.footer-brand p {
-
-    color: #CBD5E1;
-
-    max-width: 400px;
-
-}
-
-.footer-column h4 {
-
-    color: var(--white-color);
-
-    margin-bottom: 1.25rem;
-
-}
-
-.footer-links {
-
-    list-style: none;
-
-}
-
-.footer-links li {
-
-    margin-bottom: 0.75rem;
-
-}
-
-.footer-links a {
-
-    color: #CBD5E1;
-
-    transition: var(--transition);
-
-}
-
-.footer-links a:hover {
-
-    color: var(--accent-color);
-
-}
-
-.footer-bottom {
-
-    padding-top: 1.5rem;
-
-    border-top: 1px solid rgba(255, 255, 255, 0.15);
-
-    text-align: center;
-
-}
-
-.footer-bottom p {
-
-    color: #94A3B8;
-
-    font-size: var(--font-sm);
-
-    margin-bottom: 0;
-
-}
-
-
-/* =====================================================
-   20. DIVIDERS
-===================================================== */
-
-.divider {
-
-    width: 100%;
-
-    height: 1px;
-
-    background-color: var(--border-color);
-
-    margin: 2rem 0;
-
-}
-
-
-/* =====================================================
-   21. ACCESSIBILITY
-===================================================== */
-
-:focus-visible {
-
-    outline: 3px solid var(--accent-color);
-
-    outline-offset: 3px;
-
-}
-
-.sr-only {
-
-    position: absolute;
-
-    width: 1px;
-
-    height: 1px;
-
-    padding: 0;
-
-    margin: -1px;
-
-    overflow: hidden;
-
-    clip: rect(0, 0, 0, 0);
-
-    white-space: nowrap;
-
-    border: 0;
-
-}
-
-
-/* =====================================================
-   22. RESPONSIVE DESIGN
-===================================================== */
-
-
-/* TABLETS */
-
-@media (max-width: 992px) {
-
-    .container {
-
-        width: min(100% - 2rem, 900px);
-
-    }
-
-    .grid-4 {
-
-        grid-template-columns: repeat(2, 1fr);
-
-    }
-
-    .grid-3 {
-
-        grid-template-columns: repeat(2, 1fr);
-
-    }
-
-    .footer-inner {
-
-        grid-template-columns: 1fr 1fr;
-
-    }
-
-}
-
-
-/* SMALL TABLETS AND LARGE PHONES */
-
-@media (max-width: 768px) {
-
-    .section {
-
-        padding: 3.5rem 0;
-
-    }
-
-    .section-large {
-
-        padding: 4.5rem 0;
-
-    }
-
-    .navbar {
-
-        flex-wrap: wrap;
-
-        padding: 1rem 0;
-
-        gap: 1rem;
-
-    }
-
-    .nav-links {
-
-        width: 100%;
-
-        flex-wrap: wrap;
-
-        gap: 1rem 1.5rem;
-
-    }
-
-    .nav-actions {
-
-        flex-wrap: wrap;
-
-    }
-
-    .grid-2,
-    .grid-3,
-    .grid-4 {
-
-        grid-template-columns: 1fr;
-
-    }
-
-    .footer-inner {
-
-        grid-template-columns: 1fr;
-
-        gap: 2rem;
-
-    }
-
-}
-
-
-/* MOBILE PHONES */
-
-@media (max-width: 480px) {
-
-    .container {
-
-        width: calc(100% - 2rem);
-
-    }
-
-    h1 {
-
-        font-size: 2rem;
-
-    }
-
-    h2 {
-
-        font-size: 1.7rem;
-
-    }
-
-    h3 {
-
-        font-size: 1.3rem;
-
-    }
-
-    .btn,
-    button[type="submit"],
-    input[type="submit"] {
-
-        width: 100%;
-
-    }
-
-    .card {
-
-        padding: 1.5rem;
-
-    }
-
-    .section-heading {
-
-        margin-bottom: 2rem;
-
-    }
-
-}
-
-
-/* =====================================================
-   23. REDUCED MOTION
-===================================================== */
-
-@media (prefers-reduced-motion: reduce) {
-
-    *,
-    *::before,
-    *::after {
-
-        scroll-behavior: auto !important;
-
-        animation-duration: 0.01ms !important;
-
-        animation-iteration-count: 1 !important;
-
-        transition-duration: 0.01ms !important;
-
-    }
-
-}
-
-/* =====================================================
-   NEXUS - SHARED BOOTSTRAP NAVBAR CUSTOMIZATION
-===================================================== */
-
-.navbar {
-    background-color: var(--primary-color) !important;
-    min-height: 80px;
-    padding: 0.75rem 0;
-}
-
-.navbar > .container {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    flex-wrap: wrap;
+    margin: 0;
+  }
 }
 
-/* BRAND */
+/* ==================== 6. SHARED FOOTER ==================== */
 
-.navbar-brand {
-    color: var(--white-color) !important;
-    font-family: var(--heading-font);
-    font-size: 1.5rem;
-    font-weight: 700;
-    letter-spacing: -0.5px;
+.nexus-footer {
+  background-color: var(--nexus-navy-deep);
+  color: rgba(255, 255, 255, 0.78);
+  border-top: 1px solid rgba(34, 211, 238, 0.18);
 }
 
-.navbar-brand:hover {
-    color: var(--accent-color) !important;
+.nexus-footer a {
+  color: rgba(255, 255, 255, 0.75);
+  text-decoration: none;
+  transition: var(--transition-base);
 }
 
-/* NAVIGATION LINKS */
-
-.navbar-dark .navbar-nav .nav-link {
-    color: #CBD5E1;
-    font-family: var(--body-font);
-    font-size: var(--font-sm);
-    font-weight: 600;
-    padding: 0.6rem 0.65rem;
-    transition: var(--transition);
+.nexus-footer a:hover {
+  color: var(--nexus-cyan);
 }
-
-.navbar-dark .navbar-nav .nav-link:hover,
-.navbar-dark .navbar-nav .nav-link.active {
-    color: var(--accent-color);
+/* FAQ Accordion Styling (Aymen) */
+.nexus-accordion .accordion-item {
+  background-color: var(--nexus-surface);
+  border: 1px solid var(--nexus-border);
+  border-radius: var(--radius-card) !important;
+  margin-bottom: 0.9rem;
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+  transition: var(--transition-base);
 }
-
-/* NAVIGATION TOGGLER */
 
-.navbar-dark .navbar-toggler {
-    border: 1px solid rgba(255, 255, 255, 0.3);
-    padding: 0.5rem 0.7rem;
+.nexus-accordion .accordion-item:hover {
+  border-color: rgba(37, 99, 235, 0.35);
 }
 
-.navbar-dark .navbar-toggler:focus {
-    box-shadow: 0 0 0 3px rgba(34, 211, 238, 0.2);
+.nexus-accordion .accordion-button {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 1.05rem;
+  color: var(--nexus-navy);
+  background-color: var(--nexus-surface);
+  padding: 1.2rem 1.4rem;
+  box-shadow: none;
 }
 
-/* NAVIGATION BUTTONS */
-
-.navbar .btn {
-    width: auto;
+.nexus-accordion .accordion-button:not(.collapsed) {
+  background-color: var(--nexus-navy);
+  color: #FFFFFF;
 }
 
-.navbar .btn-sm {
-    padding: 0.55rem 1rem;
-    font-size: var(--font-sm);
-    border-radius: var(--radius-sm);
+.nexus-accordion .accordion-button:not(.collapsed) i {
+  color: var(--nexus-cyan) !important;
 }
 
-/* ORGANIZER LOGIN BUTTON */
-
-.navbar .btn-outline-light {
-    color: var(--white-color);
-    border: 1px solid rgba(255, 255, 255, 0.5);
-    background-color: transparent;
+.nexus-accordion .accordion-button:not(.collapsed)::after {
+  filter: brightness(0) invert(1);
 }
 
-.navbar .btn-outline-light:hover {
-    background-color: var(--white-color);
-    color: var(--primary-color);
-    border-color: var(--white-color);
+.nexus-accordion .accordion-body {
+  padding: 1.25rem 1.4rem;
+  background-color: var(--nexus-surface);
+  border-top: 1px solid var(--nexus-border);
+  line-height: 1.7;
 }
-
-/* MOBILE NAVIGATION */
 
-@media (max-width: 991.98px) {
+/* ==================== 7. AHMED PAGES (About, Team, Venue) ==================== */
+/* Add custom styles for About, Team, and Venue below */
 
-    .navbar-collapse {
-        padding: 1rem 0;
-    }
-
-    .navbar-nav {
-        gap: 0.25rem;
-    }
-
-    .navbar .d-flex {
-        padding-top: 1rem;
-        flex-wrap: wrap;
-    }
-
-}
+/* ==================== 8. ABDALLAH PAGES (Registration, Contact, Login, Dashboard) ==================== */
+/* Add custom styles for Forms and Dashboard below */
