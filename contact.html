@@ -2,257 +2,666 @@
 <html lang="en">
 
 <head>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Contact Us | TechConf</title>
+    <title>Contact Us | NEXUS Conference</title>
 
-    <!-- CSS Files -->
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <!-- Shared NEXUS CSS -->
     <link rel="stylesheet" href="assets/css/style.css">
+
+    <!-- Contact Page CSS -->
+    <link rel="stylesheet" href="assets/css/abdallah.css">
+
 </head>
 
 <body>
 
 
-<!-- Shared Navbar -->
+<!-- =====================================================
+     SHARED NAVBAR
+===================================================== -->
+
 <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+
     <div class="container">
-        <a class="navbar-brand fw-bold" href="index.html">TechConf 2026</a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+
+        <a class="navbar-brand fw-bold" href="index.html">
+            NEXUS Conference
+        </a>
+
+        <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#mainNav"
+                aria-controls="mainNav"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
             <span class="navbar-toggler-icon"></span>
+
         </button>
+
+
         <div class="collapse navbar-collapse" id="mainNav">
+
             <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-                <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
-                <li class="nav-item"><a class="nav-link" href="program.html">Program</a></li>
-                <li class="nav-item"><a class="nav-link" href="speakers.html">Speakers</a></li>
-                <li class="nav-item"><a class="nav-link" href="team.html">Team</a></li>
-                <li class="nav-item"><a class="nav-link" href="venue.html">Venue</a></li>
-                <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
-                <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
-                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">About</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="program.html">Program</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="speakers.html">Speakers</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="team.html">Team</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="venue.html">Venue</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="gallery.html">Gallery</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="faq.html">FAQ</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link active"
+                       aria-current="page"
+                       href="contact.html">
+                        Contact
+                    </a>
+                </li>
+
             </ul>
+
+
             <div class="d-flex gap-2">
-                <a href="registration.html" class="btn btn-primary btn-sm">Register</a>
-                <a href="login.html" class="btn btn-outline-light btn-sm">Organizer Login</a>
+
+                <a href="registration.html"
+                   class="btn btn-primary btn-sm">
+                    Register
+                </a>
+
+                <a href="login.html"
+                   class="btn btn-outline-light btn-sm">
+                    Organizer Login
+                </a>
+
             </div>
+
         </div>
+
     </div>
+
 </nav>
 
-<!-- =========================
-     CONTACT HEADER
-========================== -->
 
-<header class="contact-header">
+<!-- =====================================================
+     CONTACT HERO
+===================================================== -->
+
+<header class="contact-hero">
 
     <div class="container">
 
-        <p class="breadcrumb">Home / Contact</p>
+        <nav class="contact-breadcrumb" aria-label="Breadcrumb">
 
-        <h1>Get In Touch</h1>
+            <a href="index.html">Home</a>
 
-        <p>
-            Reach out to our team for support, registrations,
-            sponsorships, and other event inquiries.
-        </p>
+            <span>/</span>
+
+            <span aria-current="page">Contact Us</span>
+
+        </nav>
+
+
+        <div class="contact-hero-content">
+
+            <span class="contact-hero-label">
+                NEXUS CONFERENCE
+            </span>
+
+            <h1>Contact Us</h1>
+
+            <p>
+                Reach out to our team for support, registrations,
+                sponsorships, and other event inquiries.
+            </p>
+
+        </div>
 
     </div>
 
 </header>
 
 
-<!-- =========================
-     MAIN CONTENT
-========================== -->
+<!-- =====================================================
+     CONTACT MAIN CONTENT
+===================================================== -->
 
-<main class="contact-main">
+<main>
+
+
+    <section class="contact-section">
+
+        <div class="container">
+
+
+            <!-- SECTION INTRODUCTION -->
+
+            <div class="contact-section-heading">
+
+                <span class="section-subtitle">
+                    WE ARE HERE TO HELP
+                </span>
+
+                <h2>Connect With Us!</h2>
+
+                <p>
+                    Have questions about NEXUS Conference?
+                    Our team is eager to assist you.
+                    Complete the form and we will get back to you
+                    as soon as possible.
+                </p>
+
+            </div>
+
+
+            <!-- CONTACT LAYOUT -->
+
+            <div class="contact-wrapper">
+
+
+                <!-- =====================================
+                     LEFT SIDE: CONTACT INFORMATION
+                ====================================== -->
+
+                <section class="contact-info">
+
+
+                    <div class="contact-info-heading">
+
+                        <span class="contact-small-title">
+                            GET IN TOUCH
+                        </span>
+
+                        <h2>Got Some Questions?</h2>
+
+                        <p>
+                            Whether you need help with registration,
+                            event information, or partnerships,
+                            we are here to help.
+                        </p>
+
+                    </div>
+
+
+                    <!-- LOCATION -->
+
+                    <div class="info-item">
+
+                        <div class="info-icon">
+
+                            <svg viewBox="0 0 24 24" fill="none"
+                                 stroke="currentColor"
+                                 stroke-width="1.8"
+                                 stroke-linecap="round"
+                                 stroke-linejoin="round"
+                                 aria-hidden="true">
+
+                                <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/>
+
+                                <circle cx="12" cy="10" r="2.5"/>
+
+                            </svg>
+
+                        </div>
+
+
+                        <div>
+
+                            <h3>Our Location</h3>
+
+                            <p>
+                                University Conference Center,
+                                Constantine, Algeria.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- EMAIL -->
+
+                    <div class="info-item">
+
+                        <div class="info-icon">
+
+                            <svg viewBox="0 0 24 24" fill="none"
+                                 stroke="currentColor"
+                                 stroke-width="1.8"
+                                 stroke-linecap="round"
+                                 stroke-linejoin="round"
+                                 aria-hidden="true">
+
+                                <rect x="3" y="5" width="18" height="14" rx="2"/>
+
+                                <path d="m3 7 9 6 9-6"/>
+
+                            </svg>
+
+                        </div>
+
+
+                        <div>
+
+                            <h3>Email Us</h3>
+
+                            <p>
+                                contact@your-domain.com
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- PHONE -->
+
+                    <div class="info-item">
+
+                        <div class="info-icon">
+
+                            <svg viewBox="0 0 24 24" fill="none"
+                                 stroke="currentColor"
+                                 stroke-width="1.8"
+                                 stroke-linecap="round"
+                                 stroke-linejoin="round"
+                                 aria-hidden="true">
+
+                                <path d="M22 16.9v3a2 2 0 0 1-2.2 2
+                                         19.8 19.8 0 0 1-8.6-3.1
+                                         19.4 19.4 0 0 1-6-6
+                                         19.8 19.8 0 0 1-3.1-8.6
+                                         A2 2 0 0 1 4.1 2h3
+                                         a2 2 0 0 1 2 1.7
+                                         c.1 1 .4 2 .7 2.9
+                                         a2 2 0 0 1-.5 2.1L8 10
+                                         a16 16 0 0 0 6 6l1.3-1.3
+                                         a2 2 0 0 1 2.1-.5
+                                         c.9.3 1.9.6 2.9.7
+                                         a2 2 0 0 1 1.7 2Z"/>
+
+                            </svg>
+
+                        </div>
+
+
+                        <div>
+
+                            <h3>Call Us</h3>
+
+                            <p>
+                                +213 XXX XXX XXX
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- SOCIAL MEDIA -->
+
+                    <div class="social-links">
+
+                        <h3>Follow NEXUS</h3>
+
+                        <div class="social-list">
+
+                            <a href="#"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                Facebook
+                            </a>
+
+                            <a href="#"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                Instagram
+                            </a>
+
+                            <a href="#"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                LinkedIn
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- DECORATIVE TEXT -->
+
+                    <div class="contact-decoration">
+
+                        <span>N</span>
+
+                    </div>
+
+
+                </section>
+
+
+                <!-- =====================================
+                     RIGHT SIDE: CONTACT FORM
+                ====================================== -->
+
+                <section class="contact-form-section">
+
+
+                    <div class="contact-form-heading">
+
+                        <h2>Send Us a Message</h2>
+
+                        <p>
+                            Fill out the form below and
+                            we will get back to you.
+                        </p>
+
+                    </div>
+
+
+                    <form action="#"
+                          method="post"
+                          class="contact-form">
+
+
+                        <!-- NAME + EMAIL -->
+
+                        <div class="form-row">
+
+
+                            <div class="form-group">
+
+                                <label for="name">
+                                    Full Name *
+                                </label>
+
+                                <input
+                                        type="text"
+                                        id="name"
+                                        name="name"
+                                        placeholder="Enter your full name"
+                                        autocomplete="name"
+                                        required
+                                >
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="email">
+                                    Email Address *
+                                </label>
+
+                                <input
+                                        type="email"
+                                        id="email"
+                                        name="email"
+                                        placeholder="Enter your email"
+                                        autocomplete="email"
+                                        required
+                                >
+
+                            </div>
+
+
+                        </div>
+
+
+                        <!-- PHONE + SUBJECT -->
+
+                        <div class="form-row">
+
+
+                            <div class="form-group">
+
+                                <label for="phone">
+                                    Phone Number
+                                </label>
+
+                                <input
+                                        type="tel"
+                                        id="phone"
+                                        name="phone"
+                                        placeholder="+213"
+                                        autocomplete="tel"
+                                >
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="subject">
+                                    Subject *
+                                </label>
+
+                                <input
+                                        type="text"
+                                        id="subject"
+                                        name="subject"
+                                        placeholder="Enter the subject"
+                                        required
+                                >
+
+                            </div>
+
+
+                        </div>
+
+
+                        <!-- INQUIRY TYPE -->
+
+                        <div class="form-group">
+
+                            <label for="inquiry">
+                                Inquiry Type *
+                            </label>
+
+                            <select id="inquiry"
+                                    name="inquiry"
+                                    required>
+
+                                <option value="" disabled selected>
+                                    Select an inquiry type
+                                </option>
+
+                                <option value="registration">
+                                    Registration
+                                </option>
+
+                                <option value="general">
+                                    General Information
+                                </option>
+
+                                <option value="sponsorship">
+                                    Sponsorship
+                                </option>
+
+                                <option value="partnership">
+                                    Partnership
+                                </option>
+
+                                <option value="other">
+                                    Other
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <!-- MESSAGE -->
+
+                        <div class="form-group">
+
+                            <label for="message">
+                                Your Message *
+                            </label>
+
+                            <textarea
+                                    id="message"
+                                    name="message"
+                                    rows="5"
+                                    placeholder="Write your message here..."
+                                    required
+                            ></textarea>
+
+                        </div>
+
+
+                        <!-- SUBMIT BUTTON -->
+
+                        <button type="submit"
+                                class="btn btn-primary contact-submit">
+
+                            Send Message
+
+                            <span aria-hidden="true">→</span>
+
+                        </button>
+
+
+                        <p class="form-note">
+                            * Required fields
+                        </p>
+
+
+                    </form>
+
+                </section>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- =====================================================
+     SHARED FOOTER
+===================================================== -->
+
+<footer class="site-footer">
 
     <div class="container">
 
-        <div class="contact-wrapper">
+        <div class="footer-inner">
 
 
-            <!-- =========================
-                 CONTACT INFORMATION
-            ========================== -->
+            <!-- BRAND -->
 
-            <section class="contact-info">
+            <div class="footer-brand">
 
-                <h2>Contact Information</h2>
+                <h3>NEXUS Conference</h3>
 
                 <p>
-                    Have questions about our conference?
-                    Our team is here to help you.
+                    Connecting Research. Shaping Tomorrow.
+                    <br>
+                    Science · Technology · Innovation
                 </p>
 
+            </div>
 
-                <!-- Location -->
 
-                <div class="info-item">
+            <!-- QUICK LINKS -->
 
-                    <h3>Our Location</h3>
+            <div class="footer-column">
 
-                    <p>
-                        University Conference Center,
-                        Constantine, Algeria.
-                    </p>
+                <h4>Quick Links</h4>
 
-                </div>
+                <ul class="footer-links">
 
+                    <li><a href="index.html">Home</a></li>
 
-                <!-- Email -->
+                    <li><a href="about.html">About Us</a></li>
 
-                <div class="info-item">
+                    <li><a href="program.html">Program</a></li>
 
-                    <h3>Email Us</h3>
+                    <li><a href="speakers.html">Speakers</a></li>
 
-                    <p>
-                        contact@techconf.com
-                    </p>
+                </ul>
 
-                </div>
+            </div>
 
 
-                <!-- Phone -->
+            <!-- SUPPORT -->
 
-                <div class="info-item">
+            <div class="footer-column">
 
-                    <h3>Call Us</h3>
+                <h4>Support</h4>
 
-                    <p>
-                        +213 XXX XXX XXX
-                    </p>
+                <ul class="footer-links">
 
-                </div>
+                    <li><a href="faq.html">FAQs</a></li>
 
+                    <li><a href="contact.html">Contact Us</a></li>
 
-                <!-- Social Media -->
+                    <li><a href="registration.html">Registration</a></li>
 
-                <div class="social-links">
+                    <li><a href="login.html">Organizer Login</a></li>
 
-                    <h3>Follow Us</h3>
+                </ul>
 
-                    <a href="#" target="_blank"
-                       rel="noopener noreferrer">Facebook</a>
+            </div>
 
-                    <a href="#" target="_blank"
-                       rel="noopener noreferrer">Instagram</a>
 
-                    <a href="#" target="_blank"
-                       rel="noopener noreferrer">LinkedIn</a>
+        </div>
 
-                </div>
 
-            </section>
+        <div class="footer-bottom">
 
-
-            <!-- =========================
-                 CONTACT FORM
-            ========================== -->
-
-            <section class="contact-form-section">
-
-                <h2>Send Us a Message</h2>
-
-                <p class="form-description">
-                    Fill out the form below and we will
-                    get back to you as soon as possible.
-                </p>
-
-
-                <form action="#" method="post" class="contact-form">
-
-
-                    <!-- Full Name -->
-
-                    <div class="form-group">
-
-                        <label for="name">Full Name</label>
-
-                        <input
-                                type="text"
-                                id="name"
-                                name="name"
-                                placeholder="Enter your full name"
-                                autocomplete="name"
-                                required
-                        >
-
-                    </div>
-
-
-                    <!-- Email -->
-
-                    <div class="form-group">
-
-                        <label for="email">Email Address</label>
-
-                        <input
-                                type="email"
-                                id="email"
-                                name="email"
-                                placeholder="Enter your email"
-                                autocomplete="email"
-                                required
-                        >
-
-                    </div>
-
-
-                    <!-- Subject -->
-
-                    <div class="form-group">
-
-                        <label for="subject">Subject</label>
-
-                        <input
-                                type="text"
-                                id="subject"
-                                name="subject"
-                                placeholder="Enter the subject"
-                                required
-                        >
-
-                    </div>
-
-
-                    <!-- Message -->
-
-                    <div class="form-group">
-
-                        <label for="message">Message</label>
-
-                        <textarea
-                                id="message"
-                                name="message"
-                                rows="6"
-                                placeholder="Write your message here..."
-                                required
-                        ></textarea>
-
-                    </div>
-
-
-                    <!-- Submit Button -->
-
-                    <button type="submit">
-                        Send Message
-                    </button>
-
-
-                </form>
-
-            </section>
-
+            <p>
+                © 2026 NEXUS Conference. All Rights Reserved.
+            </p>
 
         </div>
 
     </div>
 
-</main>
+</footer>
 
+
+<!-- Bootstrap JavaScript -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
 
