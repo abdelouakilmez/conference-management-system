@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="9dc68139-4b1b-4649-b729-f1319c413835" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/assets/css/abdallah.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/css/style.css" beforeDir="false" afterPath="$PROJECT_DIR$/assets/css/style.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/contact.html" beforeDir="false" afterPath="$PROJECT_DIR$/contact.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/login.html" beforeDir="false" afterPath="$PROJECT_DIR$/login.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/registration.html" beforeDir="false" afterPath="$PROJECT_DIR$/registration.html" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="CSS File" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitToolBoxStore">
+    <option name="recentBranches">
+      <RecentBranches>
+        <option name="branchesForRepo">
+          <list>
+            <RecentBranchesForRepo>
+              <option name="branches">
+                <list>
+                  <RecentBranch>
+                    <option name="branchName" value="main" />
+                    <option name="lastUsedInstant" value="1795981481" />
+                  </RecentBranch>
+                  <RecentBranch>
+                    <option name="branchName" value="feature/abdallah-pages" />
+                    <option name="lastUsedInstant" value="1795951612" />
+                  </RecentBranch>
+                </list>
+              </option>
+              <option name="repositoryRootUrl" value="file://$PROJECT_DIR$" />
+            </RecentBranchesForRepo>
+          </list>
+        </option>
+      </RecentBranches>
+    </option>
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.2862331921859211" />
+      <entry key="MS500" value="2.9756244177849824" />
+      <entry key="S2" value="7.0920709510577025" />
+      <entry key="S5" value="11.438461357462554" />
+      <entry key="S10" value="16.65479274349525" />
+      <entry key="S30" value="28.007901171124598" />
+      <entry key="S60" value="41.259527559533595" />
+      <entry key="M2" value="67.01420354465121" />
+      <entry key="M5" value="110.58124656730885" />
+      <entry key="M10" value="151.3207469709188" />
+      <entry key="M15" value="192.3856655761985" />
+      <entry key="M30" value="335.6487264344266" />
+      <entry key="H1" value="594.1034916167057" />
+      <entry key="H2" value="898.2055343545194" />
+      <entry key="H4" value="1148.7287904403447" />
+      <entry key="D1" value="1440.6581546354578" />
+      <entry key="W1" value="1500.671362253717" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="3.5384980852987945E-12" />
+      <entry key="MS500" value="0.005125825213483939" />
+      <entry key="S2" value="0.26826775264343317" />
+      <entry key="S5" value="0.6447370196279928" />
+      <entry key="S10" value="1.0018447957322485" />
+      <entry key="S30" value="1.5900761898301257" />
+      <entry key="S60" value="2.181704583944193" />
+      <entry key="M2" value="3.1367177024148165" />
+      <entry key="M5" value="4.484580742259396" />
+      <entry key="M10" value="5.47904891996591" />
+      <entry key="M15" value="6.381325606415969" />
+      <entry key="M30" value="9.650482787822664" />
+      <entry key="H1" value="15.783656053517358" />
+      <entry key="H2" value="22.956772352592438" />
+      <entry key="H4" value="28.76357832123026" />
+      <entry key="D1" value="35.41457219264969" />
+      <entry key="W1" value="36.767599641675226" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.6673970769905779" />
+      <entry key="MS500" value="2.7281055785660473" />
+      <entry key="S2" value="7.193497077944014" />
+      <entry key="S5" value="11.954568808352175" />
+      <entry key="S10" value="17.555545437078663" />
+      <entry key="S30" value="29.540486818798183" />
+      <entry key="S60" value="43.399137349249976" />
+      <entry key="M2" value="70.11737116393245" />
+      <entry key="M5" value="115.04436250024288" />
+      <entry key="M10" value="156.78562067365957" />
+      <entry key="M15" value="198.75473625009482" />
+      <entry key="M30" value="345.28465690788653" />
+      <entry key="H1" value="609.8675522888851" />
+      <entry key="H2" value="921.1431691561618" />
+      <entry key="H4" value="1177.4784635223834" />
+      <entry key="D1" value="1476.069506181026" />
+      <entry key="W1" value="1537.4384743746748" />
+    </decayedShown>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="SECURITY_PROBLEMS_TAB" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3MmMs6WMZ3dlf5tQPdIcqMaCqJ7" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;feature/abdallah-pages&quot;,
+    &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/Demtri/repos/conference-management-system&quot;,
+    &quot;list.type.of.created.stylesheet&quot;: &quot;CSS&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.sourceCode.HTML&quot;
+  }
+}</component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-WS-263.7307.202" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="9dc68139-4b1b-4649-b729-f1319c413835" name="Changes" comment="" />
+      <created>1795951492895</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1795951492895</updated>
+      <workItem from="1795951494057" duration="3158000" />
+      <workItem from="1795976872380" duration="5699000" />
+      <workItem from="1796064668883" duration="3729000" />
+      <workItem from="1796076926859" duration="3564000" />
+      <workItem from="1796133143363" duration="2992000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="feature/abdallah-pages" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
