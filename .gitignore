@@ -1,2 +1,16 @@
-uploads/*
-!uploads/.gitkeep
+# Uploaded files (personal data) are never committed
+uploads/certificates/*
+!uploads/certificates/.gitkeep
+!uploads/certificates/.htaccess
+uploads/photos/*
+!uploads/photos/.gitkeep
+!uploads/photos/.htaccess
+
+# Local backup of the old project
+backup/
+
+# IDE / OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
