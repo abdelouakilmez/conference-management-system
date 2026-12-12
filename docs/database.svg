@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="640" id="db-diagram" direction="ltr" viewBox="0 0 1000 640" role="img" aria-label="مخطط قاعدة البيانات والعلاقات"><style>
+.bx{fill:#fff;stroke:#123C35;stroke-width:1.6}.bx-dark{fill:#123C35}.bx-em{fill:#e3f4ef;stroke:#20A58A;stroke-width:1.6}.bx-cu{fill:#fbefe3;stroke:#E9A66B;stroke-width:1.6}.bx-db{fill:#eef2ff;stroke:#4338ca;stroke-width:1.6}.bx-red{fill:#fff1f2;stroke:#be123c;stroke-width:1.4;stroke-dasharray:5 4}
+.t{font:600 14px "Segoe UI",Tahoma,sans-serif;fill:#123C35}.tw{font:700 14px "Segoe UI",Tahoma,sans-serif;fill:#fff}.ts{font:12px Consolas,"Segoe UI",monospace;fill:#17231F}.tm{font:11.5px "Segoe UI",Tahoma,sans-serif;fill:#5d6b66}.tr{font:600 11.5px "Segoe UI",Tahoma,sans-serif;fill:#be123c}
+.ar{stroke:#20A58A;stroke-width:2.2;fill:none}.ar2{stroke:#E9A66B;stroke-width:2.2;fill:none;stroke-dasharray:7 5}.rel{stroke:#4338ca;stroke-width:1.8;fill:none}
+.pk{font:700 12px Consolas,monospace;fill:#b45309}.fk{font:700 12px Consolas,monospace;fill:#4338ca}.col{font:12px Consolas,monospace;fill:#17231F}.card-n{font:700 13px "Segoe UI",sans-serif;fill:#4338ca}
+</style>
+  <text x="500" y="24" text-anchor="middle" class="t" style="font-size:17px">nexus_conference — tables and relationships</text>
+  <!-- intervenants x10 -->
+  <rect x="10" y="40" width="230" height="184" rx="10" class="bx"/><rect x="10" y="40" width="230" height="30" rx="10" class="bx-dark"/>
+  <text x="125" y="61" text-anchor="middle" class="tw">intervenants (speakers)</text>
+  <text x="20" y="83" class="pk">PK id</text>
+  <text x="20" y="101" class="col">full_name</text><text x="20" y="119" class="col">affiliation</text><text x="20" y="137" class="col">talk_topic</text>
+  <text x="20" y="155" class="col">bio</text><text x="20" y="173" class="col">photo</text><text x="20" y="191" class="col">display_order</text><text x="20" y="209" class="col">created_at</text>
+  <!-- programme x270 -->
+  <rect x="270" y="40" width="230" height="220" rx="10" class="bx"/><rect x="270" y="40" width="230" height="30" rx="10" class="bx-dark"/>
+  <text x="385" y="61" text-anchor="middle" class="tw">programme (sessions)</text>
+  <text x="280" y="83" class="pk">PK id</text>
+  <text x="280" y="101" class="col">day_number (1–14)</text><text x="280" y="119" class="col">start_time</text><text x="280" y="137" class="col">end_time (&gt; start)</text>
+  <text x="280" y="155" class="col">title</text><text x="280" y="173" class="col">description</text><text x="280" y="191" class="col">session_type ENUM</text><text x="280" y="209" class="col">room</text>
+  <text x="280" y="227" class="fk">FK speaker_id</text><text x="280" y="245" class="col">created_at</text>
+  <!-- inscription_sessions x530 -->
+  <rect x="530" y="40" width="200" height="76" rx="10" class="bx"/><rect x="530" y="40" width="200" height="30" rx="10" class="bx-dark"/>
+  <text x="630" y="61" text-anchor="middle" class="tw">inscription_sessions</text>
+  <text x="540" y="83" class="fk">PK,FK inscription_id</text>
+  <text x="540" y="101" class="fk">PK,FK programme_id</text>
+  <!-- inscriptions x760 -->
+  <rect x="760" y="40" width="230" height="256" rx="10" class="bx"/><rect x="760" y="40" width="230" height="30" rx="10" class="bx-dark"/>
+  <text x="875" y="61" text-anchor="middle" class="tw">inscriptions</text>
+  <text x="770" y="83" class="pk">PK id</text>
+  <text x="770" y="101" class="col">last_name</text><text x="770" y="119" class="col">first_name</text><text x="770" y="137" class="col">email UNIQUE</text>
+  <text x="770" y="155" class="col">phone</text><text x="770" y="173" class="col">organization</text><text x="770" y="191" class="col">category ENUM</text>
+  <text x="770" y="209" class="col">certificate_path</text><text x="770" y="227" class="col">status ENUM</text><text x="770" y="245" class="col">terms_accepted (=1)</text>
+  <text x="770" y="263" class="col">created_at</text><text x="770" y="281" class="col">updated_at</text>
+  <!-- relations -->
+  <path d="M270,223 L255,223 L255,79 L240,79" class="rel"/>
+  <text x="246" y="74" class="card-n">1</text><text x="258" y="218" class="card-n">N</text>
+  <path d="M530,97 L515,97 L515,79 L500,79" class="rel"/>
+  <text x="503" y="74" class="card-n">1</text><text x="518" y="112" class="card-n">N</text>
+  <path d="M730,79 L760,79" class="rel"/>
+  <text x="747" y="74" class="card-n">1</text><text x="733" y="95" class="card-n">N</text>
+  <text x="16" y="246" class="tm">speaker deleted →</text><text x="16" y="262" class="tm">programme.speaker_id = NULL</text>
+  <text x="630" y="140" text-anchor="middle" class="tm">many-to-many link:</text>
+  <text x="630" y="156" text-anchor="middle" class="tm">delete either side → rows deleted</text>
+  <text x="630" y="172" text-anchor="middle" class="tm">(ON DELETE CASCADE)</text>
+  <!-- row 2 standalone -->
+  <rect x="10" y="330" width="300" height="290" rx="10" class="bx"/><rect x="10" y="330" width="300" height="30" rx="10" class="bx-dark"/>
+  <text x="160" y="351" text-anchor="middle" class="tw">conference_info (1 row: id = 1)</text>
+  <text x="20" y="373" class="pk">PK id  CHECK (id = 1)</text>
+  <text x="20" y="391" class="col">title, theme, description</text><text x="20" y="409" class="col">context, objectives</text><text x="20" y="427" class="col">target_audience, topics</text>
+  <text x="20" y="445" class="col">start_date (DATETIME)</text><text x="20" y="463" class="col">end_date (DATE)</text><text x="20" y="481" class="col">venue_name, address</text>
+  <text x="20" y="499" class="col">latitude, longitude</text><text x="20" y="517" class="col">capacity (NULL = no limit)</text><text x="20" y="535" class="col">contact_email, contact_phone</text>
+  <text x="20" y="553" class="col">facebook/instagram/linkedin/x_url</text><text x="20" y="571" class="col">updated_at</text>
+  <text x="20" y="600" class="tm">read by every page (get_conference)</text>
+  <rect x="350" y="330" width="290" height="220" rx="10" class="bx"/><rect x="350" y="330" width="290" height="30" rx="10" class="bx-dark"/>
+  <text x="495" y="351" text-anchor="middle" class="tw">organisateurs (team + accounts)</text>
+  <text x="360" y="373" class="pk">PK id</text>
+  <text x="360" y="391" class="col">full_name, role, institution</text><text x="360" y="409" class="col">photo, display_order</text><text x="360" y="427" class="col">email UNIQUE (login)</text>
+  <text x="360" y="445" class="col">password_hash (NULL = no access)</text><text x="360" y="463" class="col">last_login</text><text x="360" y="481" class="col">created_at</text>
+  <text x="360" y="520" class="tm">used by team pages and by login</text>
+  <rect x="680" y="330" width="310" height="180" rx="10" class="bx"/><rect x="680" y="330" width="310" height="30" rx="10" class="bx-dark"/>
+  <text x="835" y="351" text-anchor="middle" class="tw">messages_contact</text>
+  <text x="690" y="373" class="pk">PK id</text>
+  <text x="690" y="391" class="col">name, email</text><text x="690" y="409" class="col">subject, message</text><text x="690" y="427" class="col">is_read (0 / 1)</text><text x="690" y="445" class="col">created_at</text>
+  <text x="690" y="480" class="tm">contact form → organizer inbox</text>
+</svg>

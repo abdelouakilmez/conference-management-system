@@ -1,0 +1,5 @@
+# Only images can be opened here, and no script can ever run.
+Options -Indexes
+<FilesMatch "\.(?i:php\d?|phtml|phar|pl|py|cgi|sh|html?|svg|js)$">
+    Require all denied
+</FilesMatch>

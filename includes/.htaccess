@@ -1,0 +1,2 @@
+# PHP include files are only loaded by other scripts, never requested directly
+Require all denied

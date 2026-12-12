@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" id="arch-diagram" direction="ltr" viewBox="0 0 1000 560" role="img" aria-label="مخطط البنية المعمارية لمشروع NEXUS"><style>
+.bx{fill:#fff;stroke:#123C35;stroke-width:1.6}.bx-dark{fill:#123C35}.bx-em{fill:#e3f4ef;stroke:#20A58A;stroke-width:1.6}.bx-cu{fill:#fbefe3;stroke:#E9A66B;stroke-width:1.6}.bx-db{fill:#eef2ff;stroke:#4338ca;stroke-width:1.6}.bx-red{fill:#fff1f2;stroke:#be123c;stroke-width:1.4;stroke-dasharray:5 4}
+.t{font:600 14px "Segoe UI",Tahoma,sans-serif;fill:#123C35}.tw{font:700 14px "Segoe UI",Tahoma,sans-serif;fill:#fff}.ts{font:12px Consolas,"Segoe UI",monospace;fill:#17231F}.tm{font:11.5px "Segoe UI",Tahoma,sans-serif;fill:#5d6b66}.tr{font:600 11.5px "Segoe UI",Tahoma,sans-serif;fill:#be123c}
+.ar{stroke:#20A58A;stroke-width:2.2;fill:none}.ar2{stroke:#E9A66B;stroke-width:2.2;fill:none;stroke-dasharray:7 5}.rel{stroke:#4338ca;stroke-width:1.8;fill:none}
+.pk{font:700 12px Consolas,monospace;fill:#b45309}.fk{font:700 12px Consolas,monospace;fill:#4338ca}.col{font:12px Consolas,monospace;fill:#17231F}.card-n{font:700 13px "Segoe UI",sans-serif;fill:#4338ca}
+</style>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#20A58A"/></marker>
+    <marker id="ah2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#E9A66B"/></marker>
+  </defs>
+  <text x="500" y="26" text-anchor="middle" class="t" style="font-size:17px">NEXUS — how a request travels (architecture)</text>
+
+  <!-- CDN -->
+  <rect x="20" y="50" width="220" height="92" rx="10" class="bx-cu"/>
+  <text x="130" y="72" text-anchor="middle" class="t">CDN (internet)</text>
+  <text x="130" y="93" text-anchor="middle" class="ts">Bootstrap 5.3.3 · Icons</text>
+  <text x="130" y="111" text-anchor="middle" class="ts">jQuery 3.7.1 · Google Fonts</text>
+  <text x="130" y="129" text-anchor="middle" class="ts">OpenStreetMap (iframe)</text>
+
+  <!-- Browser -->
+  <rect x="20" y="180" width="220" height="230" rx="12" class="bx"/>
+  <rect x="20" y="180" width="220" height="34" rx="12" class="bx-dark"/>
+  <text x="130" y="203" text-anchor="middle" class="tw">Browser (visitor / organizer)</text>
+  <text x="34" y="238" class="ts">HTML + style.css / admin.css</text>
+  <text x="34" y="260" class="ts">main.js: countdown, lightbox</text>
+  <text x="34" y="282" class="ts">registration.js: validation,</text>
+  <text x="34" y="300" class="ts">  certificate field (students)</text>
+  <text x="34" y="322" class="ts">contact.js · admin.js</text>
+  <text x="34" y="350" class="tm">Forms: normal POST + hidden</text>
+  <text x="34" y="368" class="tm">csrf_token (no AJAX)</text>
+  <text x="34" y="392" class="tm">Session cookie: NEXUSSESSID</text>
+
+  <!-- Apache -->
+  <rect x="300" y="180" width="180" height="230" rx="12" class="bx"/>
+  <rect x="300" y="180" width="180" height="34" rx="12" class="bx-dark"/>
+  <text x="390" y="203" text-anchor="middle" class="tw">Apache (XAMPP)</text>
+  <text x="314" y="240" class="ts">.htaccess rules:</text>
+  <rect x="312" y="252" width="156" height="104" rx="8" class="bx-red"/>
+  <text x="322" y="272" class="tr">403 Forbidden for:</text>
+  <text x="322" y="292" class="ts">config/  includes/</text>
+  <text x="322" y="310" class="ts">database/  backup/</text>
+  <text x="322" y="328" class="ts">uploads/certificates/</text>
+  <text x="322" y="346" class="ts">photos/: no scripts</text>
+  <text x="314" y="384" class="tm">security headers (nosniff,</text>
+  <text x="314" y="400" class="tm">X-Frame-Options)</text>
+
+  <!-- PHP pages -->
+  <rect x="540" y="60" width="250" height="160" rx="12" class="bx-em"/>
+  <text x="665" y="84" text-anchor="middle" class="t">Public PHP pages</text>
+  <text x="554" y="108" class="ts">index  about  program</text>
+  <text x="554" y="126" class="ts">speakers  team  venue</text>
+  <text x="554" y="144" class="ts">gallery  faq  contact</text>
+  <text x="554" y="162" class="ts">registration  login</text>
+  <text x="554" y="180" class="ts">logout  setup</text>
+  <text x="554" y="204" class="tm">each page = 1 file (no router)</text>
+
+  <rect x="540" y="236" width="250" height="132" rx="12" class="bx-em"/>
+  <text x="665" y="260" text-anchor="middle" class="t">admin/ pages</text>
+  <text x="554" y="282" class="ts">require_login() first</text>
+  <text x="554" y="300" class="ts">index conference team</text>
+  <text x="554" y="318" class="ts">program speakers messages</text>
+  <text x="554" y="336" class="ts">registrations  -edit</text>
+  <text x="554" y="354" class="ts">certificate  export (CSV)</text>
+
+  <rect x="540" y="384" width="250" height="160" rx="12" class="bx"/>
+  <text x="665" y="408" text-anchor="middle" class="t">includes/ (shared code)</text>
+  <text x="554" y="430" class="ts">init.php: config + session</text>
+  <text x="554" y="448" class="ts">db.php: db() → one PDO</text>
+  <text x="554" y="466" class="ts">functions.php: e(), CSRF,</text>
+  <text x="554" y="484" class="ts">  require_login(), uploads</text>
+  <text x="554" y="502" class="ts">conference.php: capacity,</text>
+  <text x="554" y="520" class="ts">  waiting list, program</text>
+  <text x="554" y="538" class="ts">header / footer / map</text>
+
+  <!-- DB -->
+  <rect x="840" y="150" width="145" height="190" rx="12" class="bx-db"/>
+  <text x="912" y="176" text-anchor="middle" class="t" style="fill:#4338ca">MariaDB</text>
+  <text x="912" y="194" text-anchor="middle" class="ts">nexus_conference</text>
+  <text x="852" y="220" class="ts">conference_info</text>
+  <text x="852" y="236" class="ts">organisateurs</text>
+  <text x="852" y="252" class="ts">intervenants</text>
+  <text x="852" y="268" class="ts">programme</text>
+  <text x="852" y="284" class="ts">inscriptions</text>
+  <text x="852" y="300" class="ts">inscription_sessions</text>
+  <text x="852" y="316" class="ts">messages_contact</text>
+
+  <!-- uploads -->
+  <rect x="840" y="390" width="145" height="110" rx="12" class="bx-cu"/>
+  <text x="912" y="414" text-anchor="middle" class="t">uploads/</text>
+  <text x="852" y="438" class="ts">certificates/</text>
+  <text x="852" y="454" class="tm">(private)</text>
+  <text x="852" y="476" class="ts">photos/</text>
+  <text x="852" y="492" class="tm">(images only)</text>
+
+  <!-- arrows -->
+  <path d="M130,142 L130,178" class="ar2" marker-end="url(#ah2)"/>
+  <path d="M240,260 L298,260" class="ar" marker-end="url(#ah)"/>
+  <text x="246" y="250" class="tm">GET / POST</text>
+  <path d="M298,340 L242,340" class="ar2" marker-end="url(#ah2)"/>
+  <text x="246" y="358" class="tm">HTML or</text>
+  <text x="246" y="373" class="tm">redirect</text>
+  <path d="M480,240 L538,160" class="ar" marker-end="url(#ah)"/>
+  <path d="M480,300 L538,300" class="ar" marker-end="url(#ah)"/>
+  <path d="M665,220 L665,234" class="ar" marker-end="url(#ah)"/>
+  <path d="M665,368 L665,382" class="ar" marker-end="url(#ah)"/>
+  <path d="M790,460 L815,460 L815,250 L838,250" class="ar" marker-end="url(#ah)"/>
+  <text x="742" y="574" class="tm"> </text>
+  <text x="796" y="240" class="tm">PDO</text>
+  <text x="796" y="226" class="tm">SQL</text>
+  <path d="M790,500 L838,470" class="ar2" marker-end="url(#ah2)"/>
+  <text x="796" y="530" class="tm">files</text>
+</svg>

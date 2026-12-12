@@ -1,0 +1,3 @@
+# Certificates contain personal data: never served directly.
+# Organizers open them through admin/certificate.php
+Require all denied
